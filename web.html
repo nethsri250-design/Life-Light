@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sexual & Reproductive Health - Awareness Project</title>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        
+        /* --- Dark Mode Background & Text Colors --- */
+        body { 
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            color: #e0e0e0; /* ප්‍රධාන අකුරු ලා අළු පාටට */
+            background-color: #1a1a1a; /* Background එක තද අළු පාටට (Dark) */
+        }
+        /* --- /End Dark Mode Colors --- */
+        
+        header { 
+            background-color:  #00022E;
+            color: white; 
+            padding: 25px 20px; 
+            text-align: center; 
+            position: relative; 
+        }
+        .lang-switcher { position: absolute; top: 15px; right: 20px; }
+        .lang-switcher button { background-color: #fff; color: #0056b3; border: 1px solid #0056b3; padding: 5px 10px; cursor: pointer; border-radius: 5px; font-weight: bold; transition: all 0.3s; }
+        .lang-switcher button:hover { background-color: #007bff; color: #fff; }
+        .lang-switcher button.active { background-color: #007bff; color: #fff; border-color: #fff; }
+        
+        header h1 { 
+            margin: 0; 
+            font-size: 5.2em; 
+            animation: textGlow 3s infinite ease-in-out;
+        }
+
+        nav { 
+            background-color: #2c3e50; 
+            padding: 10px; 
+            text-align: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 100; 
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); 
+        }
+        nav ul { list-style-type: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; }
+        nav ul li { display: list-item; } 
+        nav ul li a { color: white; text-decoration: none; padding: 12px 18px; display: block; transition: background-color 0.3s; border-radius: 5px; margin: 2px 5px; font-size: 0.9em;}
+        nav ul li a:hover { background-color: #007bff; color: #fff; }
+        
+        main { 
+            max-width: 850px; 
+            margin: 30px auto; 
+            padding: 0 15px; 
+            animation: fadeIn 1s ease-in;
+        }
+
+        section { 
+            background-color: #2b2b2b; /* Section වල Background එක මඳක් ලා Dark පාටකට */
+            color: #e0e0e0; /* Section ඇතුළේ අකුරුත් ලා පාටට */
+            margin-bottom: 25px; 
+            padding: 25px 30px; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* Dark mode එකට ගැලපෙන shadow */
+            border-left: 5px solid #007bff; /* Border එකේ පාට මඳක් වෙනස් කිරීම */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px); 
+            box-shadow: 0 8px 16px rgba(0,0,0,0.4); 
+        }
+
+        main h2 { 
+            color: #0099ff; /* මාතෘකා වල පාට Dark mode එකට ගැලපෙන්න වෙනස් කිරීම */
+            border-bottom: 2px solid #444; /* ඉරේ පාට වෙනස් කිරීම */
+            padding-bottom: 10px; 
+            margin-top: 0; 
+        }
+        
+        footer { background-color: #2c3e50; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+        .flex-container { display: flex; align-items: center; gap: 20px; margin-bottom: 15px; }
+        .flex-container img { width: 150px; height: 150px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
+        .flex-container p { margin: 0; }
+        .flex-container.image-right { flex-direction: row-reverse; }
+        
+        .lang-en { display: none; }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        @keyframes textGlow {
+            0% { text-shadow: 0 0 5px rgba(255, 255, 255, 0.5); }
+            50% { text-shadow: 0 0 20px rgba(255, 255, 255, 0.9); }
+            100% { text-shadow: 0 0 5px rgba(255, 255, 255, 0.5); }
+        }
+
+        /* Mobile Responsive Code */
+        @media (max-width: 600px) {
+            body { font-size: 16px; }
+            header { padding-top: 60px; }
+            .lang-switcher { position: static; margin-bottom: 15px; }
+            header h1 { 
+                font-size: 1.8em; 
+                animation: none; 
+            }
+            nav ul li a { font-size: 0.8em; padding: 10px 8px; }
+            main { margin-top: 20px; }
+            section { padding: 20px 25px; }
+            .flex-container, .flex-container.image-right { flex-direction: column; }
+            .flex-container img { width: 100%; height: auto; margin-bottom: 15px; }
+            section:hover {
+                transform: none;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.3); 
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="lang-switcher">
+            <button onclick="setLanguage('si')" class="lang-btn active" data-lang="si">සිංහල</button>
+            <button onclick="setLanguage('en')" class="lang-btn" data-lang="en">English</button>
+        </div>
+        
+        <h1 class="lang-si"> ජීවිතයට ආලෝකයක් </h1>
+        <h1 class="lang-en">LifeLight </h1>
+        
+        <p class="lang-si">ENH 3155 - ක්‍රීඩාව, සෞඛ්‍යය සහ යහපැවැත්ම </p>
+        <p class="lang-en">ENH 3155 - Sport, Health and Well-being </p>
+    </header>
+
+    <nav>
+        <ul>
+            <li class="lang-si"><a href="#home">මුල් පිටුව</a></li>
+            <li class="lang-en"><a href="#home">Home</a></li>
+            
+            <li class="lang-si"><a href="#sexual_health">ලිංගික සෞඛ්‍යය </a></li>
+            <li class="lang-en"><a href="#sexual_health">Sexual Health </a></li>
+
+            <li class="lang-si"><a href="#consent">කැමැත්ත </a></li>
+            <li class="lang-en"><a href="#consent">Consent </a></li>
+            
+            <li class="lang-si"><a href="#safe_practices">ආරක්ෂිත පිළිවෙත් </a></li>
+            <li class="lang-en"><a href="#safe_practices">Safe Practices</a></li>
+            
+            <li class="lang-si"><a href="#reproductive_rights">ප්‍රජනන අයිතිය </a></li>
+            <li class="lang-en"><a href="#reproductive_rights">Reproductive Rights </a></li>
+            
+            <li class="lang-si"><a href="#communication">ගෞරවනීය සන්නිවේදනය </a></li>
+            <li class="lang-en"><a href="#communication">Respectful Communication </a></li>
+            
+            <li class="lang-si"><a href="#menstrual_health">ඔසප් සෞඛ්‍යය </a></li>
+            <li class="lang-en"><a href="#menstrual_health">Menstrual Health </a></li>
+            
+            <li class="lang-si"><a href="#counseling">උපදේශන සේවා</a></li>
+            <li class="lang-en"><a href="#counseling">Counseling Services </a></li>
+            
+            <li class="lang-si"><a href="#seeking_advice">උපදෙස් ලබා ගැනීම </a></li>
+            <li class="lang-en"><a href="#seeking_advice">Seeking Advice </a></li>
+            
+            <li class="lang-si"><a href="#open_discussions">විවෘත සාකච්ඡා </a></li>
+            <li class="lang-en"><a href="#open_discussions">Open Discussions </a></li>
+            
+            <li class="lang-si"><a href="#mental_wellbeing">මානසික යහපැවැත්ම </a></li>
+            <li class="lang-en"><a href="#mental_wellbeing">Mental Well-being </a></li>
+			
+			<li class="lang-si"><a href="#comments">අදහස්</a></li>
+			<li class="lang-en"><a href="#comments">Comments</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home">
+            <div class="lang-si">
+                <h2>ව්‍යාපෘතියට සාදරයෙන් පිළිගනිමු! ✨</h2>
+                <p>මෙම ඩිජිටල් ඉගෙනුම් මොඩියුලය  නිර්මාණය කර ඇත්තේ අපගේ පීඨයේ තරුණ වැඩිහිටියන් (වයස 20-27) සඳහා ලිංගික සහ ප්‍රජනක සෞඛ්‍යයේ අත්‍යවශ්‍ය අංග පිළිබඳව දැනුවත් කිරීම සඳහාය. මෙය ඔබට ස්වයං-අධ්‍යයන, මාර්ගගත සම්පතක් ලෙස  නිර්මාණය කර ඇත.</p>
+            </div>
+            <div class="lang-en">
+                <h2>Welcome to the Project! ✨</h2>
+                <p>This Digital Learning Module is designed to educate young adults (Ages 20-27) in our faculty on essential aspects of sexual and reproductive health. This is offered as a self-paced, online learning resource.</p>
+            </div>
+        </section>
+
+        <section id="sexual_health">
+            <div class="lang-si">
+                <h2>මාතෘකාව: ලිංගික සෞඛ්‍යය</h2>
+                
+				<div class="flex-container">
+                    <img src="https://www.sskidneyhospital.com/blog/img/causes-of-male-infertility-and-sexual-health.jpeg" alt="Teamwork"> 
+				<p>ලිංගික සෞඛ්‍ය යනු හුදෙක් රෝගාබාධවලින් හෝ දුර්වලතාවලින් තොරවීමක් පමණක් නොවේ. එය ලෝක සෞඛ්‍ය සංවිධානය (WHO) විසින් අර්ථ දක්වන්නේ, ලිංගිකත්වය සම්බන්ධ ශාරීරික, මානසික, චිත්තවේගීය සහ සමාජීය යහපැවැත්මේ තත්ත්වය වශයෙනි. මෙය අතිශයින් වැදගත් වන්නේ, ලිංගිකත්වය යනු මානව පැවැත්මේ හා සබඳතාවල ස්වභාවික, ධනාත්මක අංගයක් වන බැවිනි. ලිංගික සෞඛ්‍ය යහපත් වීම, පුද්ගලයෙකුගේ සමස්ත ජීවන තත්ත්වය, ආත්ම අභිමානය සහ සබඳතා වල තෘප්තිමත්භාවයට සෘජුවම බලපායි. ලිංගික සෞඛ්‍ය තහවුරු කර ගැනීම සඳහා ප්‍රධාන අංග කිහිපයක් සලකා බැලිය යුතුය.  "ලිංගික අධ්‍යාපනය"එහි මූලික පියවරයි. නිවැරදි තොරතුරු දැන ගැනීමෙන් අනවශ්‍ය ගැබ්ගැනීම් සහ ලිංගිකව සම්ප්‍රේෂණය වන ආසාදන වළක්වා ගැනීමට හැකි වේ. </i></p>
+				 <p>
+				 </div>
+				<h3><b>
+				ලිංගික සෞඛ්‍යය සහ යහපැවැත්ම සදහා පහත කරුණු සම්පූර්ණ විය යුතු බව ලෝක සෞඛ්‍යය සංවිධානය පෙන්වා දෙයි .
+				
+				</b> 
+				</h3>
+				</p>
+				<P>
+				<ul>
+				<li>ලිංගිකත්වය පිළිබද පරිපූර්ණ තොරතුරු ලබා ගැනීමට අවස්ථාව සහ ප්‍රවේශය තිබිය යුතුයි. </li>
+				<li>තමන්ගේ අවදානම හදුනා ගැනීමට සහ අනාරක්ෂිත ලිංගික ඇසුර මගින් ඇතිවිය හැකි ප්‍රතිවිපාක ගැන දැනුවත්භාවය තිබිය යුතුයි. </li>
+				<li>ලිංගික සෞඛ්‍යය සම්බන්ධ සේවාවන් සදහා ප්‍රවේශ වීමට හැකියාව තිබිය යුතුයි.
+ </li> 
+				<li>ලිංගික සෞඛ්‍යය පවත්වාගැනීම සම්බන්ධයෙන් ධනාත්මක ආකල්පයක් සහිත වටපිටාවක් තිබිය යුතුයි. </li> 
+				</ul>
+				</i></p>
+				<p>ලිංගික සෞඛ්‍ය යහපත් වීමට  සබඳතාවන්හි ගුණාත්මකභාවය තීරණාත්මක ය. සියලු ලිංගික ක්‍රියාකාරකම් සඳහා දෙපාර්ශවයේම නිදහස් හා ස්වේච්ඡා කැමැත්ත අත්‍යවශ්‍ය කොන්දේසියකි. එසේම, ලිංගිකත්වය පිළිබඳව විවෘතව හා අවංකව සන්නිවේදනය කිරීම, විශ්වාසය ගොඩනැගීමට සහ චිත්තවේගීය බැඳීම ශක්තිමත් කිරීමට උපකාරී වේ. ලිංගික සෞඛ්‍ය ගැටලු ඇති වූ විට වෛද්‍ය උපදෙස් පැතීම මෙන්ම, සියලු පුද්ගලයන්ගේ ලිංගික අනන්‍යතාවන්ට සහ ප්‍රකාශනයන්ට ගරු කිරීමද මෙහි වැදගත් කොටස් වේ. </P>
+            <P>ලිංගික සෞඛ්‍ය යනු පෞද්ගලික වගකීමක් මෙන්ම සමාජීය වගකීමක්ද වේ. එය ශාරීරික රෝග වැළැක්වීමට අමතරව, මානසික ආතතිය අඩු කිරීමටත්, යහපත් සබඳතා පවත්වා ගැනීමටත්, ජීවිතය පිළිබඳව ධනාත්මක ආකල්පයක් ඇති කර ගැනීමටත් දායක වේ. එමනිසා, සෑම පුද්ගලයෙකුම දැනුවත්භාවය, සන්නිවේදනය සහ වගකීම පෙරදැරි කරගෙන ලිංගික සෞඛ්‍ය ගැන සැලකිලිමත් වීම, සාර්ථක හා තෘප්තිමත් ජීවිතයකට මග පාදනු ඇත.</p>
+			</div>
+            <div class="lang-en">
+                <h2>Topic: Sexual Health</h2>
+                <div class="flex-container">
+                    <img src="https://www.sskidneyhospital.com/blog/img/causes-of-male-infertility-and-sexual-health.jpeg" alt="Teamwork"> 
+				<p> Sexual health is not simply the absence of disease or infirmity. It is defined by the World Health Organization (WHO) as a state of physical, mental, emotional and social well-being in relation to sexuality. This is extremely important because sexuality is a natural, positive aspect of human existence and relationships. Good sexual health directly affects a person's overall quality of life, self-esteem and satisfaction with relationships. Several key elements should be considered to ensure sexual health. "Sex education" is the basic step. Knowing the right information can prevent unwanted pregnancies and sexually transmitted infections. </i></p>
+				<p> </div>
+				<h3><b>
+				The World Health Organization points out that the following points should be fulfilled for sexual health and well-being.
+				
+				</b> 
+				</h3>
+				  </p>
+				  <P>
+				<ul>
+				<li>There should be opportunity and access to comprehensive information about sexuality. </li>
+				<li>There should be awareness of one's own risks and the consequences of unprotected sex.
+ </li> 
+				<li>There should be the ability to access sexual health services. </li>
+				<li>A positive environment is essential for maintaining sexual health. </li> 
+				</ul>
+				</p>
+				<p>The quality of relationships is crucial for good sexual health. Free and voluntary consent from both parties is an essential condition for all sexual activities. Also, open and honest communication about sexuality helps build trust and strengthen emotional bonds. Seeking medical advice when sexual health problems arise, as well as respecting the sexual identities and expressions of all individuals, are important parts of this. </p>
+            <p>Sexual health is a personal responsibility as well as a social responsibility. In addition to preventing physical diseases, it contributes to reducing mental stress, maintaining good relationships, and having a positive attitude towards life. Therefore, taking care of sexual health with awareness, communication, and responsibility will lead to a successful and fulfilling life. </p>
+			</div>
+        </section>
+
+        <section id="consent">
+    
+    <div class="lang-si">
+        <h2>කැමැත්ත: ලිංගික සෞඛ්‍යයේ සහ ප්‍රජනන අයිතිවාසිකම්වල මූලික පදනම</h2>
+        <div class="flex-container">
+                    <img src="https://findmymethod.org/static/5df91da9dc4d97b6f1003df12cf7e2ca/700cb/Blog-about-Sexual-Consent.png" alt="consent">
+
+        <p>ලිංගික සෞඛ්‍යය සහ ප්‍රජනන අයිතිවාසිකම් යනු මිනිස් අයිතිවාසිකම්වල අත්‍යවශ්‍ය කොටසක් වන අතර, එය යහපත් ජීවිතයක් ගත කිරීම සඳහා තීරණාත්මක වේ. මෙම සෞඛ්‍ය සම්පන්න රාමුව තුළ කැමැත්ත යන සංකල්පය මූලික පදනම ලෙස ක්‍රියා කරයි. කැමැත්ත යනු, බලපෑමකින් තොරව, නිදහස්ව සහ දැනුවත්ව, ඕනෑම ලිංගික ක්‍රියාවකට සම්බන්ධ වීමට පුද්ගලයෙකු දෙන පැහැදිලි අවසරයයි. එය සබඳතාවල ගෞරවය, විශ්වාසය සහ ආරක්ෂාව තහවුරු කරන ප්‍රධාන මූලධර්මයකි. කැමැත්ත නොමැති ඕනෑම ලිංගික ක්‍රියාවක් ලිංගික අතවරයක් හෝ අපයෝජනයක් ලෙස සැලකේ.</p>
+</div>
+
+        <h3>කැමැත්ත යනු කුමක්ද?</h3>
+        <p>කැමැත්ත යන්න සරලව "ඔව්" හෝ "නැහැ" යන්නට වඩා පුළුල් සංකල්පයකි. එයට පහත සඳහන් අත්‍යවශ්‍ය අංග ඇතුළත් විය යුතුය:</p>
+        <ol>
+            <li><strong>නිදහසේ දීම:</strong> කිසිදු බලකිරීමක්, තර්ජනයක්, පීඩනයක් හෝ බිය ගැන්වීමක් නොමැතිව කැමැත්ත ලබා දිය යුතුය. නිහඬතාවය හෝ අකමැත්ත ප්‍රකාශ නොකිරීම කිසිසේත් කැමැත්ත නොවේ.</li>
+            <li><strong>ආපසු ලබාගත හැකි වීම:</strong> ඕනෑම අවස්ථාවක, ක්‍රියාවලිය අතරතුරදී පවා, කැමැත්ත වෙනස් කිරීමට හෝ ඉවත් කර ගැනීමට හැක. කැමැත්ත ඉවත් කළ පසු වහාම ක්‍රියාව නතර කළ යුතුය.</li>
+            <li><strong>දැනුවත් වීම:</strong> කුමක් කිරීමට යන්නේද යන්න පිළිබඳව පැහැදිලි සහ අවංක තොරතුරු මත කැමැත්ත ලබා දිය යුතුය. උදාහරණයක් ලෙස, කොන්ඩම් භාවිත කරන බව පවසා එය නොකිරීම කැමැත්ත උල්ලංඝනය කිරීමකි.</li>
+            <li><strong>උනන්දුවෙන් යුක්ත වීම:</strong> කැමැත්ත පැහැදිලි උනන්දුවකින් සහ ප්‍රීතියෙන් යුතුව ප්‍රකාශ විය යුතුය. සැක සහිත බව හෝ මඳ අකමැත්ත කැමැත්ත ලෙස නොසැලකේ.</li>
+            <li><strong>විශේෂිත වීම:</strong> එක් ක්‍රියාවකට හෝ අවස්ථාවකට ලබා දෙන කැමැත්ත, වෙනත් ක්‍රියාවකට හෝ අනාගත අවස්ථාවකට අදාළ නොවේ. සෑම නව ක්‍රියාවකටම හෝ අවස්ථාවකටම නැවත කැමැත්ත ලබා ගත යුතුය.</li>
+        </ol>
+
+        <h3>ලිංගික සෞඛ්‍ය සහ ප්‍රජනනයට කැමැත්තෙහි වැදගත්කම</h3>
+        <p>ලිංගික සෞඛ්‍ය සහ ප්‍රජනන අයිතිවාසිකම් සාක්ෂාත් කර ගැනීම සඳහා කැමැත්ත අත්‍යවශ්‍ය වේ:</p>
+        <ol>
+            <li><strong>ආරක්ෂිත සහ සතුටුදායක සබඳතා:</strong> කැමැත්ත පිළිබඳ සංවාදයක් ඇති කිරීම තුළින් හවුල්කරුවන් අතර අවංක සන්නිවේදනයක් සහ අන්‍යෝන්‍ය ගෞරවයක් ඇති වේ. මෙය සබඳතා ශක්තිමත් කරන අතර ලිංගික ක්‍රියාවෙන් සතුටක් ලැබීමට දායක වේ.</li>
+            <li><strong>ලිංගික අපයෝජනය වැළැක්වීම:</strong> කැමැත්ත නොමැතිව සිදුකරන ඕනෑම ක්‍රියාවක් වැළැක්වීමට නෛතික සහ සදාචාරාත්මක පදනම සපයයි.</li>
+            <li><strong>ප්‍රජනන තීරණ ගැනීමේ අයිතිය:</strong> ගැබ් ගැනීමක් සැලසුම් කිරීමේදී හෝ උපත් පාලන ක්‍රම භාවිතා කිරීමේදී දෙදෙනාගේම කැමැත්ත, දැනුවත් තීරණ ගැනීම සඳහා මූලික වේ.</li>
+            <li><strong>මානසික යහපැවැත්ම:</strong> කැමැත්ත පදනම් කරගත් සබඳතා තුළින් පුද්ගලයාගේ ශරීරය පිළිබඳ ස්වාධීනත්වය තහවුරු වන අතර, මානසික පීඩනය, කම්පනය සහ වරදකාරී හැඟීම් අවම වේ.</li>
+        </ol>
+
+        <h3>කැමැත්ත ලබා දිය නොහැකි අවස්ථා</h3>
+        <p>සමහර අවස්ථාවලදී පුද්ගලයෙකුට නීත්‍යානුකූලව හෝ සදාචාරාත්මකව කැමැත්ත ලබා දිය නොහැක. එනම්:</p>
+        <ol>
+            <li><strong>මත්ද්‍රව්‍ය හෝ මත්පැන් බලපෑම යටතේ සිටීම:</strong> දැඩි ලෙස බීමත්ව හෝ මත්ද්‍රව්‍යවල බලපෑමට ලක්ව සිටින පුද්ගලයෙකුට දැනුවත්ව කැමැත්ත ප්‍රකාශ කළ නොහැක.</li>
+            <li><strong>අධිකාරී හෝ විශ්වාසදායක ස්ථානයක්:</strong> ගුරුවරුන්, වෛද්‍යවරුන්, රැකියා ස්ථානයේ ප්‍රධානීන් වැනි අධිකාරී තනතුරු දරන අය සමඟ ඇති සම්බන්ධතා වලදී කැමැත්ත සත්‍ය වශයෙන්ම නිදහස් නොවිය හැක.</li>
+            <li><strong>නින්දේ හෝ සිහිසුන්ව සිටීම:</strong> සිහිසුන්ව සිටින හෝ නිදා සිටින පුද්ගලයෙකුට කැමැත්ත ලබා දිය නොහැක.</li>
+            <li><strong>වයස අවුරුදු සීමාව:</strong> නීත්‍යානුකූල වයසට අඩු (ශ්‍රී ලංකාවේ අවුරුදු 16ට අඩු) ඕනෑම අයෙකු සමඟ ලිංගික ක්‍රියාවල යෙදීම නීතිය ඉදිරියේ අපරාධයකි.</li>
+        </ol>
+
+        <h4>ලිංගික කැමැත්ත ලිංගික ක්‍රියාකාරකම් වලට සම්බන්ධ වේ. එනම්:</h4>
+        <ol>
+            <li>ලිංගික සංසර්ගය.</li>
+            <li>ලිංගික ආකාරයකින් කෙනෙකු ස්පර්ශ කිරීම.</li>
+            <li>ලිංගික රූප බෙදා ගැනීම.</li>
+            <li>අන්තර්ජාල ලිංගික ක්‍රියාකාරකම්.</li>
+        </ol>
+        <p>ඔබ සම්බන්ධතාවයක සිටීද නැද්ද යන්න ගැටළුවක් නොවේ. ප්‍රචණ්ඩත්වයෙන්, පීඩනයෙන් සහ පාලනයෙන් තොර ලිංගික ක්‍රියාකාරකම්වල යෙදීමට කැමැත්ත තිබිය යුතුය.</p>
+
+        <p>ලිංගික සෞඛ්‍යය, යහපැවැත්ම සහ ප්‍රජනන අයිතිවාසිකම් තහවුරු කිරීම සඳහා කැමැත්ත පිළිබඳ සංකල්පය සමාජය තුළ ගැඹුරින් මුල් බැස ගත යුතුය. එය හුදෙක් නීතිමය අවශ්‍යතාවක් පමණක් නොව, මානව ගරුත්වය සහ අන්‍යෝන්‍ය ගෞරවය මත පදනම් වූ සංස්කෘතියක හරයයි.</p>
+        <p>සෑම පුද්ගලයෙකුටම තම ශරීරය පිළිබඳව තීරණ ගැනීමේ අයිතිය ඇති අතර, කැමැත්ත පිළිබඳ පැහැදිලි සන්නිවේදනයක් සහ ගෞරවයක් තුළින් පමණක් ආරක්ෂිත, සතුටුදායක සහ සදාචාරාත්මක ලිංගික ජීවිතයක් ගත කළ හැකිය. එබැවින්, කැමැත්ත යනු ආරක්ෂිත ලිංගික සෞඛ්‍ය පරිසරයක හුස්ම ගැනීම වන අතර එය නොමැතිව කිසිදු සම්බන්ධතාවක් ඉදිරියට නොයා යුතුය.</p>
+    </div>
+
+    <div class="lang-en">
+        <h2>Consent: The Fundamental Basis of Sexual Health and Reproductive Rights</h2>
+<div class="flex-container">
+                    <img src="https://findmymethod.org/static/5df91da9dc4d97b6f1003df12cf7e2ca/700cb/Blog-about-Sexual-Consent.png" alt="consent">
+
+        <p>Sexual health and reproductive rights are an essential part of human rights, and are crucial for living a good life. The concept of consent serves as a fundamental foundation within this healthy framework. Consent is the explicit permission that a person gives, without influence, freely and knowingly, to engage in any sexual activity. It is a key principle that establishes respect, trust and safety in relationships. Any sexual activity without consent is considered sexual assault or abuse.</p>
+        </div>
+        <h3>What is consent?</h3>
+        <p>Consent is a broader concept than simply saying “yes” or “no”. It must include the following essential elements:</p>
+        <ol>
+            <li><strong>Freely given:</strong> Consent must be given without any coercion, threat, pressure or intimidation. Silence or not expressing consent is not consent at all.</li>
+            <li><strong>Revocable:</strong> Consent can be changed or withdrawn at any time, even during the process. Once consent is withdrawn, the action must stop immediately.</li>
+            <li><strong>Informed:</strong> Consent must be given based on clear and honest information about what is going to happen. For example, saying you will use a condom and then not doing so is a violation of consent.</li>
+            <li><strong>Willing:</strong> Consent must be expressed with clear interest and joy. Doubt or slight reluctance is not considered consent.</li>
+            <li><strong>Specific:</strong> Consent given for one act or situation does not apply to another act or situation in the future. Consent must be obtained again for each new act or situation.</li>
+        </ol>
+
+        <h3>The importance of consent for sexual health and reproduction</h3>
+        <p>Consent is essential for the realization of sexual health and reproductive rights:</p>
+        <ol>
+            <li><strong>Safe and satisfying relationships:</strong> By establishing a conversation about consent, honest communication and mutual respect between partners are established. This strengthens relationships and contributes to the enjoyment of sexual activity.</li>
+            <li><strong>Prevention of sexual abuse:</strong> Provides a legal and moral basis for preventing any act that is performed without consent.</li>
+            <li><strong>The right to make reproductive decisions:</strong> When planning a pregnancy or using birth control, the consent of both parties is fundamental to making informed decisions.</li>
+            <li><strong>Psychological well-being:</strong> Consent-based relationships ensure the independence of the person over his or her body, and minimize stress, trauma and feelings of guilt.</li>
+        </ol>
+
+        <h3>Situations where consent cannot be given</h3>
+        <p>There are some situations where a person cannot legally or morally give consent. For example:</p>
+        <ol>
+            <li><strong>Being under the influence of drugs or alcohol:</strong> A person who is heavily intoxicated or under the influence of drugs cannot give informed consent.</li>
+            <li><strong>Authority or trust:</strong> Consent may not be truly free in relationships with those in positions of authority, such as teachers, doctors, and workplace bosses.</li>
+            <li><strong>Asleep or unconscious:</strong> A person who is unconscious or asleep cannot give consent.</li>
+            <li><strong>Age limit:</strong> Engaging in sexual activity with anyone under the legal age (under 16 in Sri Lanka) is a crime in the eyes of the law.</li>
+        </ol>
+
+        <h4>Sexual consent relates to sexual activity. That is:</h4>
+        <ol>
+            <li>Sexual intercourse.</li>
+            <li>Touching someone in a sexual way.</li>
+            <li>Sharing sexual images.</li>
+            <li>Online sexual activity.</li>
+        </ol>
+        <p>It does not matter whether you are in a relationship or not. There must be consent to engage in sexual activity that is free from violence, coercion, and control.</p>
+
+        <p>The concept of consent must be deeply rooted in society to ensure sexual health, well-being, and reproductive rights. It is not just a legal requirement, but the essence of a culture based on human dignity and mutual respect.</p>
+        <p>Every person has the right to make decisions about their own body, and only through clear communication of consent and respect can a safe, satisfying, and ethical sex life be enjoyed. Therefore, consent is the breath of a safe sexual health environment, and no relationship should proceed without it.</p>
+    </div>
+</section>
+        
+        <section id="safe_practices">
+            <div class="lang-si">
+                <h2>මාතෘකාව: ආරක්ෂිත පිළිවෙත් </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://images.herzindagi.info/her-zindagi-english/images/2025/06/26/article/image/safe-sex-practices-1750944471130.webp" alt="safe_practices">
+                    <p>ලිංගික හා ප්‍රජනක සෞඛ්‍යය (SRH) යනු වයස අවුරුදු 20-27 අතර තරුණ වැඩිහිටියන්ගේ යහපැවැත්ම සඳහා අත්‍යවශ්‍ය වන අතර,
+					ඔවුන් තම ලිංගික තීරණ වලට බලපාන ප්‍රධාන ජීව විද්‍යාත්මක හා සමාජීය වෙනස්කම් අත්විඳිති. ආරක්ෂිත ලිංගික හැසිරීම් වලට දැනුවත්භාවය,
+					වගකීම සහ ආරක්ෂණ ක්‍රම භාවිතා කිරීම ඇතුළත් වේ. කොන්ඩම්, මුඛ ප්‍රතිංධිසරාේධක, IUD සහ එන්නත් නිවැරදි හා ස්ථාවර භාවිතය
+					ලිංගිකව සම්ප්‍රේෂණය වන ආසාදන (STIs) සහ අනපේක්ෂිත ගැබ්ගැනීම් යන දෙකම වළක්වයි. ද්විත්ව ආරක්ෂාව - වෙනත් උපත් පාලන
+					ක්‍රමයක් සමඟ කොන්ඩම් භාවිතා කිරීම - උපරිම ආරක්ෂාව ලබා දෙයි. නිතිපතා වෛද්‍ය පරීක්ෂණ සහ ලිංගාශ්‍රිත රෝග පරීක්ෂණ ද 
+					අත්‍යවශ්‍ය වේ.</p>
+               		
+				</div>
+				<p>ශාරීරික ආරක්ෂාවෙන් ඔබ්බට, ආරක්ෂිත පිළිවෙත් කැමැත්ත සහ සන්නිවේදනය අවධාරණය කරයි. සෑම ලිංගික ක්‍රියාවකටම පැහැදිලි, දැනුවත් සහ ස්වේච්ඡා කැමැත්ත ඇතුළත් විය යුතුය. සීමාවන් සහ උපත් පාලන ක්‍රම පිළිබඳ හවුල්කරුවන් අතර විවෘත සන්නිවේදනය ගෞරවය සහ චිත්තවේගීය ආරක්ෂාව ප්‍රවර්ධනය කරයි. සෞඛ්‍ය සම්පන්න සාකච්ඡා පෝෂණය කිරීම සහ රහස්‍ය උපදේශනය ලබා දීම සඳහා අධ්‍යාපන ආයතන වැදගත් කාර්යභාරයක් ඉටු කරයි. </P>
+            <p>ලිංගාශ්‍රිත රෝග වැළැක්වීම සඳහා HIV, HPV, සිෆිලිස් සහ ගොනෝරියා වැනි ආසාදන පිළිබඳ දැනුවත්භාවය අවශ්‍ය වේ. වැළැක්වීමේ පියවර අතර කොන්ඩම් භාවිතය, ලිංගික සහකරුවන් සීමා කිරීම, එන්නත් කිරීම සහ නිතිපතා පරීක්ෂා කිරීම ඇතුළත් වේ.  සමහර ආසාදන රෝග ලක්ෂණ නොමැති බැවින්, පරීක්ෂා කිරීම ඉතා වැදගත් වේ. </P>
+			<p>චිත්තවේගීය හා මානසික යහපැවැත්ම ලිංගික ආරක්ෂාවේ තවත් අංගයකි. සෞඛ්‍ය සම්පන්න සබඳතා විශ්වාසය සහ අන්‍යෝන්‍ය ගෞරවය මත පදනම් වේ. බලහත්කාර හෝ අපයෝජන හැසිරීම් හඳුනා ගැනීම සහ වළක්වා ගැනීම ගෞරවය සහ විශ්වාසය පවත්වා ගැනීම සඳහා වැදගත් වේ. </P>
+			<p>ඩිජිටල් යුගයේ දී, ලිංගික ආරක්ෂාව මාර්ගගත හැසිරීම් දක්වා විහිදේ. පෞද්ගලිකත්වය ආරක්ෂා කිරීම, සමීප රූප බෙදා ගැනීමෙන් වැළකීම සහ නීතිමය ඇඟවුම් තේරුම් ගැනීම අත්‍යවශ්‍ය වේ. </P>
+			<p>ඩිජිටල් යුගයේ දී, ලිංගික ආරක්ෂාව මාර්ගගත හැසිරීම් දක්වා විහිදේ. පෞද්ගලිකත්වය ආරක්ෂා කිරීම, සමීප රූප බෙදා ගැනීමෙන් වැළකීම සහ නීතිමය ඇඟවුම් තේරුම් ගැනීම අත්‍යවශ්‍ය වේ. </P>
+			</div>
+            <div class="lang-en">
+                <h2>Topic: Safe Practices </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://images.herzindagi.info/her-zindagi-english/images/2025/06/26/article/image/safe-sex-practices-1750944471130.webp" alt="safe_practices">
+                    <p>Sexual and reproductive health (SRH) is vital for the well-being of young adults 
+					aged 20–27, who experience major biological and social changes that influence their sexual decisions.
+					Safe sexual behavior involves awareness, responsibility, and the use of protection methods.
+					Correct and consistent use of condoms, oral contraceptives, IUDs, and injectables prevents
+					both sexually transmitted infections (STIs) and unintended pregnancies. Dual protection — using condoms
+					with another contraceptive — offers maximum safety. Regular medical check-ups and STI testing are also essential.</p>
+               		
+				</div>
+				<p>Beyond physical protection, safe practices emphasize consent and communication. Every sexual act must involve clear, informed, and voluntary consent. Open communication between partners about boundaries and contraception promotes respect and emotional safety. Educational institutions play a vital role in fostering healthy discussions and providing confidential counseling. </p> 
+            <p>Preventing STIs requires awareness of infections such as HIV, HPV, syphilis, and gonorrhea. Preventive measures include condom use, limiting sexual partners, vaccination, and regular screening. Since some infections are asymptomatic, testing is crucial.
+ </p>
+     <p>Emotional and psychological well-being is another aspect of sexual safety. Healthy relationships are based on trust and mutual respect. Recognizing and avoiding coercive or abusive behaviors is important for maintaining dignity and confidence. </p>
+			<p>In the digital era, sexual safety extends to online behavior. Protecting privacy, avoiding the sharing of intimate images, and understanding legal implications are essential. </p>
+			<p>Overall, promoting SRH through education, healthcare access, emotional support, and digital literacy empowers young adults to make informed, responsible, and respectful choices about their bodies and relationships. </p>
+			
+			</div>
+        </section>
+        
+        <section id="reproductive_rights">
+            <div class="lang-si">
+                <h2>මාතෘකාව: ප්‍රජනන අයිතිය </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://blogsmedia.lse.ac.uk/blogs.dir/24/files/2023/10/bofa-cover.png" alt="reproductive_rights">
+                    <p>ප්‍රජනන අයිතිය යනු මූලික මානව අයිතිවාසිකමක් වන අතර සෑම පුද්ගලයෙකුටම තම ශරීරය, ලිංගිකත්වය සහ ප්‍රජනනය සම්බන්ධයෙන්
+					නිදහස්ව හා වගකීමෙන් යුතුව තීරණ ගැනීමේ හැකියාව එයින් අදහස් කරයි. මෙම අයිතිවාසිකම් වලට දරුවන් ලැබීමට හෝ නොලැබීමට ඇති 
+					අයිතිය, දරුවන් අතර කාල පරතරය තීරණය කිරීමට ඇති අයිතිය සහ ලිංගිකත්වය හා ප්‍රජනනය සම්බන්ධයෙන් කිසිදු බලකිරීමකින් තොරව
+					දැනුවත්ව තීරණ ගැනීමට ඇති නිදහස අයත් වේ. ප්‍රජනන අයිතිය, කායික, මානසික සහ සමාජීය යහපැවැත්මේ අනිවාර්ය අංගයක් ලෙස ගෝලීය
+					වශයෙන් පිළිගනු ලබන අතර එය මිනිස් ගෞරවය සහ ස්වාධිපත්‍යය තහවුරු කරයි. </p>
+               		
+				</div>
+				<p>
+				මෙම අයිතිය තහවුරු කිරීමේදී ස්ත්‍රී පුරුෂ සමානාත්මතාවය සහ කාන්තා සවිබලගැන්වීම සඳහා ඇති වැදගත්කම අතිමහත් ය. 
+				කාන්තාවන්ට තම ප්‍රජනන සෞඛ්‍යය පිළිබඳව තීරණ ගැනීමේ බලය ලැබීමෙන ඔවුන්ට අධ්‍යාපන, රැකියා සහ සමාජීය කටයුතුවලට පූර්ණ ලෙස දායක වීමට අවස්ථාව සැලසේ. ප්‍රජනන අයිතිය සුරැකීම සඳහා, ගුණාත්මක ප්‍රජනන සෞඛ්‍ය සේවා, පවුල් සැලසුම් ක්‍රම, ආරක්ෂිත මාතෘ සත්කාර, ලිංගික සෞඛ්‍ය අධ්‍යාපනය සහ රෝග නිවාරණය සඳහා බාධාවකින් තොරව ප්‍රවේශයක් තිබීම අත්‍යවශ්‍ය වේ. මෙම සේවාවන් මඟින් අනවශ්‍ය ගැබ්ගැනීම්, 
+				අනාරක්ෂිත ගබ්සා කිරීම් සහ මාතෘ මරණ සැලකිය යුතු ලෙස අවම කළ හැකි අතර, ලිංගිකව සම්ප්‍රේෂණය වන රෝග ව්‍යාප්තිය පාලනය කිරීමට ද උපකාරී වේ.
+				</p>
+				<p> ප්‍රජනන අයිතිවාසිකම් නොසලකා හැරීම විශේෂයෙන්ම අවදානමට ලක් වූ ප්‍රජාවන් තුළ, සෞඛ්‍ය ගැටලු උග්‍ර කිරීමට සහ ආර්ථික අවාසි ඇති කිරීමට හේතු වේ. ප්‍රජනන අයිතිය සුරැකීම යනු හුදෙක් සෞඛ්‍ය ප්‍රශ්නයක් පමණක් නොව එය සාධාරණත්වය, සමානාත්මතාවය සහ මානව හිමිකම් හා බැඳුණු ගැටලුවකි. එබැවින්, මෙම අයිතිවාසිකම් ආරක්ෂා කිරීම සඳහා නීතිමය රාමු ශක්තිමත් කිරීම, සමාජීය සම්මතයන් වෙනස් කිරීම සහ අධ්‍යාපනය ලබා දීම රජයන්ගේ සහ සමාජයේ වගකීමයි. අවසාන වශයෙන්, ප්‍රජනන අයිතිය තහවුරු 
+				කිරීමෙන් සෑම පුද්ගලයෙකුටම තම ජීවිතය පිළිබඳ පාලනය ලබා දෙන අතර එය වඩාත් නිරෝගී, 
+				සාධාරණ සහ සමෘද්ධිමත් සමාජයක් නිර්මාණය කිරීමට දායක වේ.  </p>
+				<p> ශ්‍රී ලංකාවේ ප්‍රජනක සෞඛ්‍යය සහ පවුල් සැලසුම් සම්බන්ධයෙන් සැලකිය යුතු ප්‍රගතියක් ලබා ඇත, නමුත් සැලකිය යුතු සීමාවන් පවතී. රජය නොමිලේ පවුල් සැලසුම් සේවා, උපත් පාලන ක්‍රම සහ මාතෘ සහ ළමා සෞඛ්‍ය සේවා සපයන අතර ඒවා මාතෘ මරණ අනුපාතය අඩු කිරීමට දායක වී ඇත. කෙසේ වෙතත්, ගබ්සාව නීත්‍යානුකූලව සීමා කර ඇති අතර මවගේ ජීවිතය අනතුරේ පවතින විට පමණක් අවසර දෙනු ලැබේ.
+				එහි ප්‍රතිඵලයක් ලෙස, බොහෝ කාන්තාවන් අනාරක්ෂිත ගබ්සා කිරීම්වලට යොමු වන අතර එය දැඩි සෞඛ්‍ය අවදානම් ඇති කරයි.</p> 
+				<p> සංස්කෘතික හා ආගමික විරෝධය හේතුවෙන් පුළුල් ලිංගික අධ්‍යාපනය තවමත් සීමිත වන අතර එය තරුණයින් අතර දැනුවත්භාවයක් 
+				නොමැතිකමට හේතු වේ. මෙම තත්වය සැලසුම් නොකළ ගැබ්ගැනීම්, ලිංගිකව සම්ප්‍රේෂණය වන ආසාදන  සහ ස්ත්‍රී පුරුෂ භාවය මත පදනම් වූ 
+				ප්‍රචණ්ඩත්වයට දායක වේ.  එබැවින් ප්‍රජනන අයිතිවාසිකම් සම්පූර්ණයෙන් සාක්ෂාත් කර ගැනීම සඳහා නීති ප්‍රතිසංස්කරණ, විවෘත අධ්‍යාපනය සහ 
+				මහජන දැනුවත්භාවය අත්‍යවශ්‍ය වේ. </p> 
+				<P>ප්‍රජනන අයිතිවාසිකම් කාන්තාවන්ට පමණක් සීමා නොවී සියලුම පුද්ගලයන්ට අයත් වේ. සමානාත්මතාවය, ගෞරවය සහ 
+				නිදහස මත පදනම් වූ සමාජයක් ගොඩනැගීම සඳහා මෙම අයිතිවාසිකම් සහතික කිරීම අත්‍යවශ්‍ය වේ.  </p>
+            </div>
+            <div class="lang-en">
+                <h2>Topic: Reproductive Rights </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://blogsmedia.lse.ac.uk/blogs.dir/24/files/2023/10/bofa-cover.png" alt="reproductive_rights">
+					<p> 
+					Reproductive rights are a fundamental human right and mean that every person has the right to make free and responsible decisions about their own body, sexuality and reproduction. These rights include the right to have or not to have children, the right to determine the spacing of children and the freedom to make informed decisions about sexuality and reproduction without coercion. Reproductive rights are 
+					globally recognized as an integral part of physical, mental and social well-being and affirm human dignity and autonomy.</P>
+					
+					</div>
+					<p> The realization of this right is of paramount importance for gender equality and women’s empowerment. Empowering women to make decisions about their reproductive health allows them to participate fully in education, employment and social life.  To protect reproductive rights, it is essential to have unhindered access to quality reproductive health services, family planning methods, safe maternal care, sexual health education and prevention. These services can significantly reduce unwanted pregnancies,
+					unsafe abortions and maternal deaths, and also help control the spread of sexually transmitted diseases.  </p>
+					<p> Neglecting reproductive rights can exacerbate health problems and create economic disadvantages, especially in vulnerable communities. Protecting reproductive rights is not just a health issue, but also a matter of justice, equality and human rights. Therefore, it is the responsibility of governments and society to strengthen legal frameworks, change social norms and provide education to protect these rights.  Ultimately, affirming reproductive rights gives every individual control over their own lives and contributes to creating a healthier,
+					more equitable and prosperous society.  </p>
+					<P> Sri Lanka has made significant progress in reproductive health and family planning, but significant limitations remain. The government provides free family planning services, contraception, and maternal and child health services, which have contributed to reducing maternal mortality. However, abortion is legally restricted and is only permitted when the mother’s life is in danger.
+					As a result, many women resort to unsafe abortions, which pose serious health risks.  </p> 
+					<p> Comprehensive sex education is still limited due to cultural and religious resistance, which leads to a lack of awareness among young people. This situation contributes to unplanned pregnancies, sexually transmitted infections, and gender-based violence.  Therefore, legal reform, 
+					open education and public awareness are essential for the full realization of reproductive rights.  </p>
+					<p> Reproductive rights belong to all individuals, not just women. Ensuring these rights is essential for building a society based on equality, dignity and freedom.</P>
+            </div>
+        </section>
+        
+        <section id="communication">
+            <div class="lang-si">
+                <h2>මාතෘකාව: ගෞරවනීය සන්නිවේදනය </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://worktalk.com/wp-content/uploads/2024/11/pexels-photo-6147015-1024x683.jpeg" alt="communication">
+					<p> ගෞරවනීය සන්නිවේදනය සෞඛ්‍ය සම්පන්න, ගෞරවනීය සහ සාධාරණ සබඳතා ගොඩනැගීමේ මූලික අංගයකි. එය වාචික, වාචික නොවන හෝ ඩිජිටල් යන සියලු ආකාරයේ අන්තර්ක්‍රියා වලදී පුද්ගලයන් අතර සත්‍යවාදී බව, සංවේදනය සහ අන්‍යෝන්‍ය ගෞරවය අවධාරණය කරයි. ලිංගික සහ ප්‍රජනක සෞඛ්‍ය සන්දර්භය තුළ, ගෞරවනීය සන්නිවේදනය පුද්ගලයන්ට බියෙන් හෝ විනිශ්චයකින් තොරව හැඟීම්, 
+					සීමාවන් සහ අවශ්‍යතා ප්‍රකාශ කළ හැකි ආරක්ෂිත අවකාශයක් නිර්මාණය කිරීමට උපකාරී වේ.  </P>
+					</div>
+					<p> ඵලදායී සන්නිවේදනය ක්‍රියාකාරී සවන්දීම සහ අවබෝධය මත පදනම් වේ. එයට කරුණාවෙන් සහ අඛණ්ඩතාවයෙන් තමන්ගේම අදහස් ප්‍රකාශ කරන අතරම අන් අයගේ දෘෂ්ටිකෝණ සහ හැඟීම් හඳුනා ගැනීම අවශ්‍ය වේ. මෙම ප්‍රවේශය විශ්වාසය ශක්තිමත් කරයි, වරදවා වටහාගැනීම් වළක්වයි, සහ චිත්තවේගීය යහපැවැත්මට සහාය වේ. සමීප සබඳතාවලදී,
+					ගෞරවනීය සන්නිවේදනය කැමැත්ත, සැනසීම සහ සමානාත්මතාවය සෑම අන්තර්ක්‍රියාවකටම කේන්ද්‍රීයව පවතින බව සහතික කරයි.  </p> 
+					<p> තවද, මෙම මූලධර්මය පුද්ගලික සබඳතාවලින් ඔබ්බට අධ්‍යාපනික, සමාජීය සහ මාර්ගගත සැකසුම් දක්වා විහිදේ. ලිංගිකත්වය, ස්ත්‍රී පුරුෂ භාවය සහ සෞඛ්‍යය වැනි සංවේදී මාතෘකා පිළිබඳ ගෞරවනීය සංවාදය ප්‍රවර්ධනය කිරීම අපකීර්තිය සහ වැරදි තොරතුරු ඉවත් කිරීමට උපකාරී වේ. 
+					එය තරුණයින්ට ලැජ්ජාවෙන් හෝ බියෙන් තොරව විශ්වාසවන්ත වැඩිහිටියන්ගෙන් සහ සෞඛ්‍ය වෘත්තිකයන්ගෙන් මග පෙන්වීම 
+					ලබා ගැනීමට දිරිගන්වයි. </p> 
+					<p> ගෞරවනීය සන්නිවේදනය යන්නෙන් අදහස් කරන්නේ අප අන් අය ගැන කතා කරන ආකාරය සහ අප ප්‍රසිද්ධියේ හෝ ඩිජිටල් ආකාරයෙන් බෙදා ගන්නා දේ පිළිබඳව සැලකිලිමත් වීමයි. 
+					ගෞරවනීය භාෂාව භාවිතා කිරීම 
+					සහ අන් අයගේ පෞද්ගලිකත්වය ආරක්ෂා කිරීම සදාචාරාත්මක වගකීම සහ චිත්තවේගීය පරිණතභාවය පෙන්නුම් කරයි.  </p>
+					<P> අවසාන වශයෙන්, ගෞරවනීය සන්නිවේදනය ගෞරවය සහ අවබෝධය පිළිබඳ සංස්කෘතියක් ගොඩනඟයි. එය පුද්ගලයන්ට විවෘතව, වගකීමෙන් සහ දයානුකම්පිතව සම්බන්ධ වීමට බලය ලබා දෙයි - පුද්ගලික වර්ධනය, සමාජ සමගිය සහ සමස්ත මානව යහපැවැත්ම සඳහා අත්‍යවශ්‍ය ගුණාංග සපයා දෙයි.
+					 </p>
+            </div>
+            <div class="lang-en">
+                <h2>Topic: Respectful Communication </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://worktalk.com/wp-content/uploads/2024/11/pexels-photo-6147015-1024x683.jpeg" alt="communication">
+					<p>Honourable communication is a fundamental aspect of building healthy, respectful, and equitable relationships. 
+					It emphasizes truthfulness, empathy, and mutual respect between individuals in all forms of interaction—whether verbal, 
+					non-verbal, or digital. In the context of sexual and reproductive health, honourable communication helps create a safe
+					space where individuals can express feelings, boundaries, and needs without fear or judgment.  </p>
+            </div>
+			 <P> Effective communication is based on active listening and understanding. It requires recognizing the perspectives and emotions of others while expressing one’s own views with kindness and integrity. 
+			 This approach strengthens trust, prevents misunderstandings, and supports emotional well-being. In intimate relationships, honourable communication ensures that consent, comfort, and equality remain central to every interaction.
+Furthermore, this principle extends beyond personal relationships to educational, social, and online settings.
+ Promoting respectful dialogue about sensitive topics such as sexuality, gender, and health helps eliminate stigma and misinformation. 
+ It encourages young people to seek guidance from trusted adults and health professionals without shame or fear. </p> 
+ <p> Honourable communication also means being mindful of how we speak about others and what we share publicly or digitally. Using respectful language and protecting others’ privacy demonstrates moral responsibility and emotional maturity.
+Ultimately, honourable communication builds a culture of respect and understanding. It empowers individuals to engage openly, responsibly, and compassionately—qualities essential for personal growth, social harmony, and overall human well-being.            </p>
+ </div>
+        </section>
+        
+        <section id="menstrual_health">
+            <div class="lang-si">
+                <h2>මාතෘකාව: ඔසප් සෞඛ්‍යය සහ සනීපාරක්ෂාව</h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://www.actionaidindia.org/wp-content/uploads/2024/04/MenstrualHygiene-Inside-Image.png" alt="Menstrual Health and Hygiene">
+					<P> ශ්‍රී ලංකාවේ ජනගහනයෙන් 51%ක් කාන්තාවන් වෙන නමුත් බහුතර කාන්තාවන්ට ඔසප් ක්‍රියාවලිය සම්බන්ධයෙන් නිසි දැනුවත්භාවයක් නැත.ඔසප් සෞඛ්‍ය සහ සනීපාරක්ෂාව සම්බන්ධයෙන් පවතින දැනුම ඉතාමත් අවම මට්ටමක පවති.ශ්‍රී ලංකාව තුළ ඔසප් සෞඛ්‍ය සහ සනීපාරක්ෂාව සම්බන්ධයෙන් දැනුවත් කිරීමේ වැඩසටහන්ද ක්‍රියාත්මක වන්නේ ඉතාමත් අවම වශයෙනි.පාරම්පරිකව පැවත එන සෞඛ්‍යට අහිතකර පුරුදු සහ
+					මිත්‍යා මත හේතු කොටගෙන ඔසප් කාලය තුළ කාන්තාවන් බොහෝ පීඩාවන්ට සහ සෞඛ්‍යමය ගැටලු වලට මුහුණ දෙනු ලබයි.  </p>
+			</div>
+			   <p> ඔසප් වීම යනුවෙන් හඳුන්වනු ලබන්නේ සප් චක්‍රයේ දී ඩිම්බකෝෂයත් තුළ බිත්තරයක් වර්ධනය වීමට පටන් ගන්නා අතර ඒ සමගම ගර්භාෂය සංසේචනය කළ බිත්තරයක් පිළිගැනීමට, සූදානම් වීමට පටන් ගනී.බිත්තරය සංසේචනය නොකළහොත් ගර්භාෂාවෙන් ශ්ලේමමල පටලය බිඳ වැටි ශරීරයෙන් බැහැර කරයි.මෙම ක්‍රියාවලිය ඔසප් වීම ලෙස හඳුන්වන අතර සාමාන්‍යයෙන් වයස අවුරුදු
+			   8-16 අතර කාලයේදී ආරම්භ වී වයස අවුරුදු 45-55 අතර කාලයේ දි මෙම ක්‍රියාවලිය අවසන් වේ.  </p> 
+			   <p> සාමාන්‍යයෙන් ඔසප් චක්‍රය සෑම දින 28කට වරක් ම සිදුවේ.  </p>
+			   <p>  </p>
+			    <p> 
+				<h3>ලිංගික සනීපාරක්ෂාව </h3>
+				   ඔසප් කාලය තුළින් අනෙක් දිනයන් හා සමානවම අනිවාර්යෙන් ලිංගික ප්‍රදේශ නිතර ජලය සහ සබන් යොදා සේදීම සිදු කළ යුතු අතර  යෝනි මාර්ගය ඉදිරිපස සිට පිටුපසට සේදිය යුතුය. පිටුපස සිට ඉදිරිපසට සේදීමෙන් ගුද මාර්ගයෙන් විෂ බීජ ඇතුළු වී ආසාදනමය තත්ත්වයන් ඇතිවීමේ හැකියාව ඇත.
+				 </p>
+				<p> 
+				<h3>
+				සනීපාරක්ෂක තුවා භාවිතය.
+				</h3>
+				වර්තමානය වන විට බහුලව භාවිතා කරනු ලබන්නේ සනිපාරක්ෂක තුවා වන අතර ඊට අමතරව ඔසප් කෝප්ප (සිලිකන් වලින් සාදන ලද) සහ ටැම්පෝන් (ශ්‍රී ලංකාවේ බහුලව භාවිතයේ නැත) භාවිත කිරීමේ හැකියාව ඇත.
+ඔසප් රුධිරය වහනය උරාගැනීම සඳහා ඔසප් සනීපාරක්ෂක තුවා භාවිත කරන අතර පිටවන රුධිර ප්‍රමාණය අනුව සෑම පැය 4-6 කට වරක් සනීපාරක්ෂක තුවා මාරු කිරීම සිදුකළ යුතුය.එමෙන්ම නියමිත ප්‍රමිතියෙන් යුතු අසාදනමය තත්ත්වයන් ඇති නොවන සනීපාරක්ෂක තුවා තෝරාගත යුතුය.එක් සනීපාරක්ෂක තුවායක් වැඩි කාලයක් පැළඳීමෙන් බැක්ටීරියා ආසාදනමය තත්ත්වයන් ඇතිවීමේ ප්‍රවණතාවයය වැඩිය.ඊට හේතුව වන්නේ වැඩි වේලාවක් එක් තුවායක් පැළඳ සිටීමෙන් තෙතමනය රඳා පවතින කාලය වැඩිවන අතර ඒ හේතුවෙන් බැක්ටීරියා වර්ධනය වී මුත්‍රා  මාර්ගයේ ආසාදනමය තත්ත්වයන් ඇතිවීමේ හැකියාව ඇත.සනීපාරක්ෂක තුවා ඇල්ලීමට පෙර හා පසු අත් සබන් යොදා හොඳින් සේදිය යුතුය. ඒ තුළින් යෝනි මාර්ගය ආශ්‍රිත ආසාදන ඇති වීම වළක්වයි.භාවිතයෙන් පසු භාවිත කරන ලද සනීපාරක්ෂක තුවා නිවැරදි ලෙස බැහැර කිරීමද අත්‍යවශ්‍ය වේ එයද ඔසප් සෞඛ්‍ය සහ සනීපාරක්ෂාව තුළ පවතින වැදගත් කරුණකි.
+පැරැණි රෙදි වැනි සෞඛ්‍ය ආරක්ෂිත නොවන ක්‍රම තවදුරටත් ලංකාව තුළ භාවිත කරන අතර එයට ප්‍රධාන හේතුව වන්නේ ආර්ථික අපහසුතා සහ නොදැනුවත්භාවයය.මෙය ප්‍රජනක සෞඛ්‍ය සඳහා දැඩි ලෙස බලපෑම් ඇති කළ හැකිය ආසාදනමය තත්ත්වයන් මෙන්ම ගැබ් ගෙල පිළිකා අවදානම ඒ තුළින් වර්ධනය වේ.රෙදි භාවිත කරන්නේ නම් සේදීමෙන් අනතුරුව ස්වභාවික හිරු එළියට නිරාවරණය කර විෂබීජ විනාශ කිරීම අත්‍යවශ්‍ය වේ. දැඩි හිරු එළියෙන් වියලීමෙන් තොරව විෂබීජ විනාශ වීමක් සිදුවන්නේ නැත.
+				</p>
+				<P> 
+				 <h3>පෝෂණය. </h3>
+				 ඔසප් වීමේ කාලය තුළින් වැඩි රුධිර ප්‍රමාණයක් අහිමි වීම හේතුවෙන් ශරීරයේ යකඩ ප්‍රතිශතය අඩු වේ.ඒ හේතුවෙන් යකඩ ප්‍රතිස්ථාපනය නොකළහොත් යකඩ ඕනතාව ඇතිවීමේ හැකියාව ඇත එම නිසා යකඩ සහිත ආහාර ගැනීම වැදගත්ය එමෙන්ම විටමින් C ශරීරයට යකඩ අවශෝෂණය කරගැනීමට උපකාර වන බැවින් දෙහි, කුරුම්බා වැනි විටමින් C සහිත ප්‍රභවයන් ආහාරයට ගැනීම සුදුසුය.මෙම කාලය තුළ පෝෂදායී ආහාර ලබා ගැනීම මෙන්ම ප්‍රමාණවත් ලෙස ජලය පානය කිරීම අත්‍යවශ්‍ය වේ.
+ඔසප් වීම සෑම දින 28කට වරක් චක්‍රයක් ලෙස සිදුවීමේ වෙනස්කම් ඇතිවිය හැකිය. මාසයෙන් මාසයට මෙහි තරමක් වෙනස්කම් ඇති වීමේ හැකියාව ඇත.
+ එය සාමාන්‍ය තත්ත්වයකි.නමුත් එම අක්‍රමිකතා දීර්ඝකාලීනව පවතින්නේ නම් වෛද්‍ය ප්‍රතිකාර ලබා ගැනීම සුදුසුය.එමෙන්ම ඔසප් කාලය තුළ ශාරීරික ව්‍යායාම සිදු කිරීම ඉතාමත් යෝග්‍යවන අතර එය වෛද්‍යවරුන් විසින් නිර්දේශ කර ඇත.ඔසප් කාලය තුළ ස්නානය කිරීමයි යහපත් ලිංගික සනීපාරක්ෂාවක් සඳහා අත්‍යවශ්‍ය වේ.ඔසප් කාලය තුළ  ස්නානය කිරීම සුදුසු නැතයි දුර්මතයක් පවතින අතර ඒ සඳහා කිසිදු විද්‍යාත්මක පදනමක් නොමැත.
+				</p>
+				<P> 
+				<h3>අක්‍රමිකතා </h3>
+				ඔසප් විමේ කාලය තුළ විවිධ අක්‍රමිකතා ඇති වීමේ හැකියාව පවතී.අධික වේදනාකාරී කැක්කුම (ඩිස්මෙනෝරියා),අධික රුධිර වහනය, කලාතුරකින් සිදුවන ඔස්ප් වීම, දින හතකට වඩා වැඩි කාලයක් ඔසප් කාලය පැවතීම, ආසාදනමය තත්ත්වයන් (විසර්ජනය, දුර්ගන්ධය) මෙම අක්‍රමිකතා හේතුවෙන් පැනඩෝල් වේදනානාශක  පානයෙන් අනතුරුව වේදනාවේ අඩුවක් නොමැති නම් එවැනි අවස්ථාවල වෛද්‍ය ප්‍රතිකාර ලබා ගැනීම සුදුසුය.එමෙන්ම අධික රුධිර වාහනය ,සුදු මැළිවීම හෘද ස්පන්දනය වැඩිවීම වැනි අවස්ථාවෙන්ම වසරක් තුළ චක්‍ර තුනකට වඩා අක්‍රමවත් ඔසප් වීමක් පවතින්නේ නම් සහ ඔසප් වීම් මගහැරී ඇත්නම්  අවස්ථා මෙන්ම වසරක් තුළ චක්‍ර තුනකට වඩා අක්‍රමවත් නම්  සහ ඔසප් වීම් මගහැරී ඇත්නම් වෛද්‍ය ප්‍රතිකාර ලබා ගැනීම සිදුකළ යුතුය.ඔසප් සෞඛ්‍ය සහ සනීපාරක්ෂාව සම්බන්ධයෙන් මෙවැනි කරුණු පිළිබඳ දැනුවත්භාවයක් තිබීම යහපත් ඔසප් සෞඛ්‍ය සහ සනීපාරක්ෂාවක් පවත්වා ගැනීම සඳහා හිතකර වේ.
+				 </p>
+			</div>
+            <div class="lang-en">
+                <h2>Topic: Menstrual Health and Hygiene </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://www.actionaidindia.org/wp-content/uploads/2024/04/MenstrualHygiene-Inside-Image.png" alt="Menstrual Health and Hygiene">
+				<p>Although 51% of Sri Lanka’s population are women, the majority of them lack proper awareness regarding menstruation and menstrual hygiene management. Knowledge about menstrual health and sanitation remains at a very minimal level. Awareness programs related to menstrual health and hygiene in Sri Lanka are also extremely limited. Because of traditional unhealthy practices and myths, women experience numerous difficulties and health issues during their menstrual periods.
+Although 51% of Sri Lanka’s population are women, the majority of them lack proper awareness regarding menstruation and menstrual hygiene management. Knowledge about menstrual health and sanitation remains at a very minimal level. Awareness programs related to menstrual health and hygiene in Sri Lanka are also extremely limited. Because of traditional unhealthy practices and myths, women experience numerous difficulties and health issues during their menstrual periods.				</p> </i>
+				
+				</div>	
+				<p> 
+				<h3><b>What is Menstruation? </b> </h3> 
+				Menstruation begins when, during the menstrual cycle, an egg starts to develop in the ovaries, and the uterus prepares to receive a fertilized egg. If fertilization does not occur, the lining of the uterus breaks down and is expelled from the body. This process is known as menstruation. Usually, it begins between the ages of 8 and 16 and ends between 45 and 55 years of age.
+Typically, a menstrual cycle occurs every 28 days.
+				</p>
+				<p>
+				<H3>Sexual Hygiene </H3>
+				During menstruation, as on any other day, it is essential to wash the genital area regularly with water and mild soap. The genital area should always be washed from front to back, not the other way around. Washing from back to front may transfer bacteria from the anus to the vagina, causing infections.
+				</P>
+				<P>
+				<h3>
+				Use of Sanitary Pads
+				</h3>	
+				<p>At present, sanitary pads are the most commonly used product,
+				but menstrual cups (made of silicon) and tampons (not widely used in Sri Lanka) are also available. Sanitary pads absorb menstrual blood 
+				and should be changed every 4–6 hours depending on the blood flow. Pads that meet proper hygiene standards and are free from infections
+				should be selected. Wearing a single pad for a long time increases the risk of bacterial infections because prolonged moisture encourages 
+				bacterial growth, which can lead to urinary tract infections. Hands should be properly washed with soap before and after changing pads to
+				prevent vaginal infections. Proper disposal of used pads is also essential and is an important part of menstrual health and hygiene. </P>
+				<p>In Sri Lanka, some women still use old cloth as a substitute due to economic difficulties and lack of awareness. This can negatively affect reproductive health and increase the risk of infections and cervical cancer. If cloth is used, it should be washed thoroughly and dried under direct sunlight to destroy germs. Without proper drying under strong sunlight, bacteria cannot be completely destroyed.
+ </p>
+				</p>
+				<P>
+			<h3>Nutrition </h3>
+			<p>During menstruation, due to blood loss, the body’s iron levels decrease. If not replenished, iron deficiency can occur.
+			Therefore, consuming iron-rich foods is important. Additionally, foods containing vitamin C such as lime and coconut water should be
+			taken to help the body absorb iron. Consuming nutritious foods and drinking adequate amounts of water are essential during this time. </p>
+			<p> 
+			The menstrual cycle may vary from month to month, and such slight irregularities are normal. However, if irregularities persist for a long time, 
+			medical advice should be sought. Light exercise during menstruation is recommended by doctors. Bathing during menstruation is also important 
+			for maintaining good hygiene. The belief that bathing during menstruation is harmful is a myth without any scientific basis.
+			</p>
+			</p>
+			<p>
+			<h3>Irregularities </h3>
+			Various irregularities can occur during menstruation such as severe cramps (dysmenorrhea), 
+			heavy bleeding, infrequent periods, periods lasting more than seven days, and infections (discharge, bad odor). 
+			If painkillers like paracetamol do not relieve pain, medical treatment should be sought. Heavy bleeding, paleness, 
+			and rapid heartbeat are also warning signs. If menstrual irregularities persist for more than three cycles per year
+			or if menstruation is missed, medical consultation is necessary.
+			
+				</p> 
+			Having proper awareness of these facts about menstrual health and hygiene is essential for maintaining good menstrual well-being.	
+				</p>
+			</div>
+        </section>
+        
+        <section id="counseling">
+    
+    <div class="lang-si">
+        <h2>ශිෂ්‍යයන් සඳහා පරීක්ෂණ සහ උපදේශන සේවාවන්</h2>
+        <div class="flex-container">
+                    <img src="https://www.abington.psu.edu/sites/abington/files/styles/left_feature_area/public/istock-1838521249.jpg?itok=BOt4gJC3" alt="counseling">
+        
+		<p>පරීක්ෂණ සහ උපදේශන සේවාවන් යනු, සාමාන්‍යයෙන් පාසල්, විද්‍යාල හෝ ප්‍රජා සෞඛ්‍ය මධ්‍යස්ථාන තුළ ලබාදෙන වැඩසටහන් වේ. මේවා සිනාරි, හඳුනා ගැනීම සහ ලිංගික සහ ප්‍රජනක සෞඛ්‍ය සම්බන්ධ ගැටලු කළමනාකරණය කිරීමේ අරමුණින් සකස් කර ඇති අතර ඒවායේ ප්‍රධාන අරමුණු මෙවැනි වේ:</p>
+        </div>
+		<ul>
+            <li>සෞඛ්‍ය ගැටලු කල්පනා කිරීමට පෙර හඳුනා ගැනීම</li>
+            <li>සිසුන්ට තම ශරීරය සහ ලිංගික සෞඛ්‍ය පිළිබඳ අධ්‍යාපනය ලබාදීම</li>
+            <li>මානසික සහ සංවේදී සුභසාධනයට සහාය දීම</li>
+            <li>සිසුන්ට ආරක්ෂිත සහ තොරතුරු සම්පන්න තීරණ ගැනීමට ශක්තිය ලබාදීම</li>
+        </ul>
+        <p>මෙම සේවාවන් රහසිගත වන අතර, සිසුන්ට තම පුද්ගලික තොරතුරු බෙදා ගැනීමේ බියකින් තොරව උපකාර ලබාගත හැකිය.</p>
+
+        <h3>1. පරීක්ෂණ සේවාවන් විස්තරාත්මකව</h3>
+        <p>පරීක්ෂණය යනු, ගැටලු තදවීම්ට පෙර සෞඛ්‍ය ගැටලු හඳුනා ගැනීමේ ක්‍රියාවලියයි. සිසුන් සඳහා සාමාන්‍යයෙන් මෙවැනි විෂයයන් ඇතුළත් වේ:</p>
+        <p>
+        <b>1. ලිංගික සංක්‍රමණ/රෝග පරීක්ෂණ (STI/STDs Testing)</b>
+        <ul>
+            <li><strong>පොදු ආසාදන:</strong> HIV, ක්ලැමිඩියා, ගෝනොරියා, සිෆිලිස්, හර්පීස්, HPV</li>
+            <li><strong>වැදගත්කම:</strong> බොහෝ ආසාදන මතක නොතිබෙන ලක්ෂණ පෙන්වුවත්, දිගුකාලීන ගැටලු ඇති කළ හැක, උදා. ප්‍රජනන හැකියාව අඩු වීම හෝ දිගුකාලීන රෝග.</li>
+            <li><strong>ක්‍රම:</strong> රුධිර පරීක්ෂණ, මුත්‍රා පරීක්ෂණ, ස්වාබ් පරීක්ෂණ</li>
+        </ul>
+
+        <b>2. ගර්භාෂා පරීක්ෂණ (Pregnancy Testing)</b>
+        <ul>
+            <li>කලින් හඳුනා ගැනීමෙන් විකල්ප සහ සෞඛ්‍ය උපදෙස් ලබාගත හැක</li>
+            <li>පරීක්ෂණ සමඟ උපදේශනයක් සිදුකර, සිසුන්ට තීරණ ගැනීමට මඟපෙන්වයි</li>
+        </ul>
+
+        <b>3. ප්‍රජනන සෞඛ්‍ය පරීක්ෂණ (Reproductive Health Check-ups)</b>
+        <ul>
+            <li>මාසික සෞඛ්‍ය, ලිංගික වර්ධනය, හෝ ප්‍රජනන පද්ධතියේ ගැටලු පරීක්ෂා කිරීම</li>
+            <li>අසමත් මාසික කාලසටහන්, හෝමෝන සම්බන්ධ ගැටලු, ලිංගික ආසාදන වැනි ගැටලු හඳුනා ගැනීම</li>
+        </ul>
+        
+        <b>4. රෝගප්‍රතිකාරක එන්නත් (Vaccinations)</b>
+        <ul>
+            <li><strong>HPV එන්නත්:</strong> ගර්භාෂා කැන්සර් වලට ප්‍රතිරෝධක</li>
+            <li><strong>Hepatitis B එන්නත්:</strong> පුළුල් ආරක්ෂාව සඳහා ලබාදෙනවා</li>
+        </ul>
+		</p>
+
+        <h3>2. උපදේශන සේවාවන් විස්තරාත්මකව (Counseling Services)</h3>
+        <p>උපදේශනය යනු, සිසුන්ට ගැටලු සාකච්ඡා කිරීමට, ප්‍රශ්න පනවා ගැනීමට සහ වෘත්තීය මගපෙන්වීම් ලබා ගැනීමට ආරක්ෂිත අවකාශයකි. මෙහි ප්‍රධාන ලක්ෂණ:</p>
+        
+        <h4>1. රහස්‍යතාවය සහ විශ්වාසය (Confidentiality & Trust)</h4>
+        <ul>
+            <li>සිසුන්ට සංවේදී තොරතුරු බෙදා ගැනීමේදී බියක් නැතිව හැකිවේ</li>
+            <li>විශ්වාසය ගොඩනඟා, ඉක්මනින් උපකාරය ලබාගැනීමට උපකාරී වේ</li>
+        </ul>
+
+        <h4>2. ලිංගික අධ්‍යාපනය සහ අවබෝධය (Sexual Education & Awareness)</h4>
+        <ul>
+            <li><strong>විෂයයන්:</strong> ප්‍රතිගර්භකරණ, ආරක්ෂිත ලිංගික ක්‍රියා, එකඟතාව, පියුබර්ටි, සෞඛ්‍ය සම්බන්ධ සබඳතා</li>
+            <li>සිසුන්ට නිවැරදි තොරතුරු ලබා දීම, අමුතු හෝ මිත්‍යාවන් මත පදනම් නොවී තීරණ ගැනීමට හැකියාව</li>
+        </ul>
+
+        <h4>3. මානසික සහ සංවේදී සහාය (Emotional & Psychological Support)</h4>
+        <ul>
+            <li>ලිංගික සහ ප්‍රජනන ගැටලු තදබල ආතතිය, අප්‍රමාණශීලීතාව හෝ තුවාල ඇති කරවා දිය හැක</li>
+            <li>උපදේශකයන් මඟින් ප්‍රතිකාර සහ මානසික සෞඛ්‍ය උපදෙස් ලබා දීම</li>
+        </ul>
+
+        <h4>4. මඟ පෙන්වීම් (Referral Services)</h4>
+        <ul>
+            <li>අවශ්‍යතාවය පරිදි, ගයිනකොලොජිස්ට්, යුරොලොජිස්ට් හෝ මානසික සෞඛ්‍ය වෘත්තීයවේදීන් වෙත රැගෙන යාම</li>
+        </ul>
+
+        <h3>3. මෙම සේවාවන් වැදගත් වන්නේ ඇයි?</h3>
+        <ul>
+            <li><strong>රෝග ප්‍රතිරෝධක:</strong> කලින් හඳුනා ගැනීම දිගුකාලීන සෞඛ්‍ය අවදානම් අඩු කරයි</li>
+            <li><strong>තොරතුරු සම්පන්න තීරණ:</strong> සිසුන්ට නිවැරදි දැනුම ලබා දීම, අසත්‍ය මිතුරන් හෝ මිතුරන් මත නොවී</li>
+            <li><strong>අවදානම් අඩු කිරීම:</strong> අනිවාර්ය නොවන ගර්භ, STI, හෝ ආරක්ෂිත නොවන ක්‍රියා අඩු වේ</li>
+            <li><strong>ශක්තිමත්වීම:</strong> සිසුන්ට තම ලිංගිකත්වය සහ සෞඛ්‍ය තීරණ ගැන විශ්වාසය ඇති වේ</li>
+            <li><strong>මානසික සුභසාධනය:</strong> සංවේදී ගැටලු stigma රහිතව සාකච්ඡා කිරීමට හැක</li>
+        </ul>
+
+        <h3>4. සේවාවන් ලබාදීමේ ක්‍රම</h3>
+        <ul>
+            <li>පාසල්/විද්‍යාල මධ්‍යස්ථාන: නිතර පරීක්ෂණ, උපදේශන සැසි</li>
+            <li>ජංගම ඒකක (Mobile Units): දූරස්ථ හෝ සේවාව අඩු ප්‍රදේශවලට ළඟා වීම</li>
+            <li>ඕන්ලයින්/ටෙලිහෙල්ත් උපදේශන: රහස්‍යතාව සහ පහසුව සපයයි</li>
+            <li>වැඩමුළු සහ සැමිනාර: කණ්ඩායම් අධ්‍යාපන සැසි, අවබෝධය වර්ධනය කිරීම</li>
+        </ul>
+
+        <h3>5. සේවාවන් මඟ පෙන්වන මූලික නීති</h3>
+        <ul>
+            <li><strong>රහස්‍යතාවය:</strong> තොරතුරු පුද්ගලිකයි</li>
+            <li><strong>ප්‍රවේශ හැකියාව:</strong> සියලු සිසුන්ට වරදකින් තොරව ලබාගත හැක</li>
+            <li><strong>අවිවාදශීලී අදහස:</strong> සිසුන්ට ආරක්ෂිතව ගැටලු සාකච්ඡා කිරීමට හැක</li>
+            <li><strong>සිසුන් මත පදනම් වූ සේවාවන්:</strong> තරුණයින්ගේ සංවර්ධන සහ සංවේදී අවශ්‍යතා සලකා බලමින් සැලසුම් කරයි</li>
+        </ul>
+
+        <h3>උදාහරණ</h3>
+        <ul>
+            <li>සිසුවෙක් අසමත් මාසික කාලසටහනක් සලකනවා. පරීක්ෂණයකින්, උපදේශකයා හෝමෝන සම්බන්ධ ගැටලුවක් හඳුනා ගනිමින් ගයිනකොලොජිස්ට් වෙත යොමු කරයි, සහ මානසික සහාය සපයයි.</li>
+            <li>විද්‍යාලයක නිදහස් STI පරීක්ෂණ පැවැත්වේ. සිසුන් anonymous ව පරීක්ෂා කර, ප්‍රතිඵල ලබාගෙන, වැලැක්වීමේ උපදේශනයක් ලබා ගනී.</li>
+            <li>එකඟතාව සහ සෞඛ්‍ය සම්බන්ධ සබඳතා පිළිබඳ වැඩමුළු, සිසුන්ට පුද්ගල සීමා ආරක්ෂිතව නාවගත කිරීමට උපකාරී වේ.</li>
+        </ul>
+    </div>
+           <div class="lang-en">
+        <h2>Topic: Confidential Screenings and Counseling Services for Students</h2>
+        
+        <div class="flex-container">
+            <img src="https://www.abington.psu.edu/sites/abington/files/styles/left_feature_area/public/istock-1838521249.jpg?itok=BOt4gJC3" alt="counseling">
+            <div>
+                <p>Screening and counseling services are programs provided to students—usually in schools, colleges, or community health centers—that focus on preventing, identifying, and managing sexual and reproductive health issues. They are meant to:</p>
+            </div>
+        </div>
+        
+        <ul>
+            <li>Detect health problems early</li>
+            <li>Educate students about their bodies and sexual health</li>
+            <li>Support emotional and psychological well-being</li>
+            <li>Empower students to make safe and informed decisions</li>
+        </ul>
+        <p>These services are confidential, which means that students can seek help without fear of their personal information being shared.</p>
+
+        <h3>1. Screening Services in Detail</h3>
+        <p>Screening is the process of checking for potential health issues before they become serious. For students, this often includes:</p>
+        
+        <h4>1. STI/STDs Testing</h4>
+        <ul>
+            <li><strong>Common infections:</strong> HIV, chlamydia, gonorrhea, syphilis, herpes, HPV</li>
+            <li><strong>Why it’s important:</strong> Many STIs don’t show immediate symptoms but can cause long-term problems like infertility or chronic illness.</li>
+            <li><strong>Methods:</strong> Blood tests, urine tests, swabs</li>
+        </ul>
+
+        <h4>2. Pregnancy Testing</h4>
+        <ul>
+            <li>Early detection allows for guidance on options and healthcare</li>
+            <li>Counseling is provided alongside testing to help students understand their choices</li>
+        </ul>
+
+        <h4>3. Reproductive Health Check-ups</h4>
+        <ul>
+            <li>Checking menstrual health, sexual development, or any reproductive system concerns</li>
+            <li>Detecting issues such as irregular periods, hormonal imbalances, or genital infections</li>
+        </ul>
+        
+        <h4>4. Vaccinations</h4>
+        <ul>
+            <li>Vaccines like <strong>HPV</strong> help prevent cervical cancer</li>
+            <li><strong>Hepatitis B</strong> vaccination is sometimes offered for broader protection</li>
+        </ul>
+
+        <h3>2. Counseling Services in Detail</h3>
+        <p>Counseling is a safe space where students can discuss concerns, ask questions, and get professional guidance. Key features:</p>
+        
+        <h4>1. Confidentiality & Trust</h4>
+        <ul>
+            <li>Students can share sensitive information without fear</li>
+            <li>Builds trust, which encourages seeking help earlier</li>
+        </ul>
+
+        <h4>2. Sexual Education & Awareness</h4>
+        <ul>
+            <li><strong>Topics include:</strong> contraception, safe sex, consent, puberty, healthy relationships</li>
+            <li>Helps students make informed choices rather than relying on myths or peers</li>
+        </ul>
+
+        <h4>3. Emotional & Psychological Support</h4>
+        <ul>
+            <li>Sexual and reproductive issues can cause stress, anxiety, or trauma</li>
+            <li>Counselors provide coping strategies and mental health support</li>
+        </ul>
+
+        <h4>4. Referral Services</h4>
+        <ul>
+            <li>When needed, students are referred to specialists like gynecologists, urologists, or mental health professionals</li>
+        </ul>
+
+        <h3>3. Why These Services Are Critical for Students</h3>
+        <ul>
+            <li><strong>Prevention:</strong> Early detection reduces long-term health risks</li>
+            <li><strong>Informed Decision-Making:</strong> Students gain accurate knowledge rather than relying on rumors</li>
+            <li><strong>Reduced Risk:</strong> Fewer unintended pregnancies, STIs, or unsafe practices</li>
+            <li><strong>Empowerment:</strong> Students feel confident in their sexuality and health choices</li>
+            <li><strong>Promotes Mental Well-being:</strong> Students can discuss sensitive issues without stigma</li>
+        </ul>
+
+        <h3>4. How Services Are Delivered</h3>
+        <ul>
+            <li>School/College Clinics: Regular check-ups, counseling sessions</li>
+            <li>Mobile Units: Reaching students in remote or underserved areas</li>
+            <li>Online/Telehealth Counseling: Offers privacy and convenience</li>
+            <li>Workshops & Seminars: Group education sessions for awareness</li>
+        </ul>
+
+        <h3>5. Principles Guiding These Services</h3>
+        <ul>
+            <li><strong>Confidentiality:</strong> Information is private</li>
+            <li><strong>Accessibility:</strong> Open to all students without discrimination</li>
+            <li><strong>Non-judgmental Approach:</strong> Students feel safe discussing any concern</li>
+            <li><strong>Student-Centered:</strong> Services are tailored to the developmental and emotional needs of young people</li>
+        </ul>
+
+        <h3>Examples</h3>
+        <ul>
+            <li>A student notices irregular menstruation. Through a screening, a counselor identifies hormonal imbalance and refers her to a gynecologist while providing emotional support.</li>
+            <li>A college offers free STI testing. Students can anonymously test, get results, and receive counseling on prevention strategies.</li>
+            <li>Workshops on consent and healthy relationships help students navigate personal boundaries safely.</li>
+        </ul>
+    </div>
+</section>
+        
+        <section id="seeking_advice">
+    
+    <div class="lang-si">
+        <h2>මාතෘකාව: ලිංගික සෞඛ්‍යය කරුණු පිළිබඳ උපදෙස් ලබා ගැනීම</h2>
+        
+        <div class="flex-container">
+            <img src="https://images.pexels.com/photos/5699475/pexels-photo-5699475.jpeg" alt="Confidential support">
+            <div>
+                <p>ලිංගික සෞඛ්‍යය යනු අපේ ජීවිතයේ ඉතා සංවේදී එහෙත් වැදගත් කොටසකි. ඒ පිළිබඳව ඔබට යම් ගැටලුවක්, ප්‍රශ්නයක් හෝ සැකයක් ඇත්නම්, ඒ ගැන කතා කිරීමට බිය නොවී, සුදුසුකම් ලත් වෘත්තිකයෙකුගෙන් උපදෙස් ලබා ගැනීම ඉතා වැදගත් වේ.</p>
+                <p>ඔබගේ ගැටලුව කුමක් වුවත්, රහස්‍යභාවය සුරකිමින් ඔබට සවන් දීමට සහ සහාය වීමට සූදානම් පුද්ගලයින් සහ ආයතන ඇත.</p>
+            </div>
+        </div>
+
+        <h3>ඇයි අපි වෘත්තීය උපදෙස් ලබාගත යුත්තේ?</h3>
+        <p>බොහෝ දෙනෙක් ලිංගික සෞඛ්‍ය ගැටලු ගැන කතා කිරීමට ලැජ්ජාව, බිය හෝ "කවුරුත් මොනවා හිතයිද" යන හැඟීම නිසා මැළි වෙති. මේ නිසා ඔවුන්:</p>
+        <ul>
+            <li>අන්තර්ජාලයෙන් (Internet) හෝ මිතුරන්ගෙන් තොරතුරු සොයයි. මෙම තොරතුරු බොහෝවිට වැරදි, අසම්පූර්ණ හෝ ඔබගේ තත්ත්වයට අදාළ නොවන ඒවා විය හැක.</li>
+            <li>වැරදි තොරතුරු මත පදනම්ව තනිවම තීරණ ගෙන, අනාරක්ෂිත ක්‍රියාවල නිරත වෙයි.</li>
+            <li>කුඩා සෞඛ්‍ය ගැටලුවක් වුවද, එය බරපතල තත්ත්වයට පත්වන තෙක් සඟවාගෙන සිටී.</li>
+        </ul>
+        <p>වෘත්තීය උපදෙසක ඇති වටිනාකම නම්, 
+		ඔබට නිවැරදි, විද්‍යාත්මක තොරතුරු ලැබීම, ඔබව විනිශ්චයකින් තොරව (non-judgmental) පිළිගැනීම, 
+		සහ ඔබගේ ගැටලුවට නිශ්චිත විසඳුමක් ලබා දීමයි. එය ඔබගේ ශාරීරික සෞඛ්‍යය මෙන්ම මානසික ආතතියද කලමනාකරණය කිරීමට උපකාරී වේ.</p>
+
+        <h3>මොනවාද මේ "උපදේශන සේවා" (Counseling Services) කියන්නේ?</h3>
+        <p>උපදේශනය යනු හුදෙක් "උපදෙස් දීමක්" නොවේ. එය ඔබ සහ පුහුණුව ලත් වෘත්තිකයෙකු (උපදේශකවරයෙකු) අතර සිදුවන රහස්‍ය සාකච්ඡාමය ක්‍රියාවලියකි. මෙහිදී:</p>
+        <ul>
+            <li>ඔබගේ ගැටලුවට, හැඟීම්වලට සහ සිතුවිලිවලට කිසිදු බාධාවකින් තොරව සවන් දීම සිදු වේ.</li>
+            <li>ඔබව විනිශ්චය කිරීමකින් තොරව, ඔබට ගෞරවාන්විතව සලකනු ලැබේ.</li>
+            <li>ගැටලුව තේරුම් ගැනීමටත්, ඔබට ඇති විකල්ප මොනවාදැයි හඳුනා ගැනීමටත්, හොඳම තීරණය ගැනීමටත් උපදේශකවරයා ඔබට සහාය වේ.</li>
+            <li>මෙය සබඳතා ගැටලු, ලිංගිකත්වය පිළිබඳ සැකයන්, අනන්‍යතාවය, මානසික ආතතිය වැනි ඕනෑම විෂයක් සාකච්ඡා කළ හැකි ආරක්ෂිත ස්ථානයකි.</li>
+            <li><strong>වැදගත්ම දේ රහස්‍යභාවයයි (Confidentiality):</strong> ඔබ පවසන කිසිදු තොරතුරක් ඔබගේ අවසරයකින් තොරව තෙවන පාර්ශවයකට හෙළි නොකිරීමට උපදේශකවරයා නීතියෙන් සහ වෘත්තීය ආචාර ධර්මවලින් බැඳී සිටී.</li>
+        </ul>
+
+        <h3>ඔබට උපදෙස් ලබාගත හැකි විශ්වාසදායක ජාතික සේවා:</h3>
+        
+        <h4>1. වෛද්‍ය සහ සායනික සේවා (Medical & Clinical Services):</h4>
+        <ul>
+            <li><strong>සෞඛ්‍ය වෛද්‍ය නිලධාරී (MOH) කාර්යාලය:</strong> සෑම ප්‍රාදේශීය ලේකම් කොට්ඨාශයකම පිහිටා ඇත. පවුල් සැලසුම් සායන, උපත් පාලන ක්‍රම, ගර්භණී සමයේ සේවා, සහ ලිංගික සෞඛ්‍ය උපදෙස් නොමිලේ ලබාගත හැක.</li>
+            <li><strong>ජාතික ලිංගාශ්‍රිත රෝග/ඒඩ්ස් මර්දන වැඩසටහන (NSACP):</strong> කොළඹ (සෙන්ට්‍රල් පොයින්ට්) සහ දිවයින පුරා ප්‍රධාන රෝහල්වල ඇති "සුව සෙත" සායන මගින් නොමිලේ, රහස්‍යභාවය සුරකිමින් ලිංගාශ්‍රිත රෝග (STI) පරීක්ෂණ, උපදේශනය සහ ප්‍රතිකාර ලබා දේ.</li>
+            <li><strong>පවුල් සැලසුම් සංගමය (FPA Sri Lanka):</strong> තරුණ තරුණියන්ට හිතකර (youth-friendly) සේවා, උපත් පාලන ක්‍රම සහ ලිංගික සෞඛ්‍යය පිළිබඳ උපදෙස් ලබා දෙන ප්‍රධාන ආයතනයකි.</li>
+        </ul>
+
+        <h4>2. ක්ෂණික ඇමතුම් සහ උපදේශන සේවා (Helplines & Counseling):</h4>
+        <ul>
+            <li><strong>ජාතික මානසික සෞඛ්‍ය උපකාරක සේවය:</strong> <a href="tel:1926"><strong>1926</strong></a> (ඕනෑම මානසික ගැටලුවක් හෝ ලිංගිකත්වය හා සම්බන්ධ මානසික ආතතියක් සඳහා දිවයින පුරා 24/7 ක්‍රියාත්මක වේ).</li>
+            <li><strong>සුමිත්‍රයෝ:</strong> <a href="tel:0112682535"><strong>011-2682535</strong></a> (රහස්‍යභාවය සුරකිමින් චිත්තවේගීය සහාය ලබා දෙන ස්වේච්ඡා ආයතනයකි. ඔබට දුරකථනයෙන් හෝ පෞද්ගලිකව ගොස් හමුවිය හැක).</li>
+            <li><strong>ශ්‍රී ලංකා ටෙලි උපදේශන සේවය:</strong> <a href="tel:1333"><strong>1333</strong></a> (විවිධ ගැටලු සඳහා වෘත්තීය උපදේශනය).</li>
+        </ul>
+    </div>
+
+    <div class="lang-en">
+        <h2>Topic: Seeking Advice on Sexual Health Matters</h2>
+
+        <div class="flex-container">
+            <img src="https://images.pexels.com/photos/5699475/pexels-photo-5699475.jpeg" alt="Confidential support">
+            <div>
+                <p>Sexual health is a sensitive yet vital part of our lives. If you have any problems, questions, or doubts, it's crucial not to be afraid to talk about them and to seek advice from a qualified professional.</p>
+                <p>Whatever your concern, there are people and organizations ready to listen and support you while maintaining strict confidentiality.</p>
+            </div>
+        </div>
+        
+        <h3>Why Should We Seek Professional Advice?</h3>
+        <p>Many people feel shame, fear, or worry about "what others might think," which makes them hesitant to discuss sexual health. Because of this, they might:</p>
+        <ul>
+            <li>Search for information online or from friends. This information is often incorrect, incomplete, or may not apply to their specific situation.</li>
+            <li>Make decisions and engage in unsafe practices based on this misinformation.</li>
+            <li>Hide a minor health issue until it becomes a serious problem.</li>
+        </ul>
+        <p>The value of professional advice is that you receive accurate, scientific information, are accepted without judgment, and get a specific solution for your problem. This helps protect your physical health and also relieves mental stress.</p>
+        
+        <h3>What Are "Counseling Services"?</h3>
+        <p>Counseling is not just "getting advice." It is a confidential, collaborative process between you and a trained professional (a counselor). During this process:</p>
+        <ul>
+            <li>You are given a safe space to talk about your problems, feelings, and thoughts without interruption.</li>
+            <li>You are treated with respect and dignity, without any judgment.</li>
+            <li>The counselor helps you understand the problem, identify your options, and support you in making the best decision for yourself.</li>
+            <li>It's a safe space to discuss any topic, such as relationship issues, sexuality, identity, or stress.</li>
+            <li><strong>Confidentiality is Key:</strong> The counselor is legally and ethically bound not to disclose any information you share with a third party without your explicit permission.</li>
+        </ul>
+
+        <h3>Reliable National Services Where You Can Get Advice:</h3>
+        
+        <h4>1. Medical & Clinical Services:</h4>
+        <ul>
+            <li><strong>Medical Officer of Health (MOH) Office:</strong> Located in every divisional secretariat. Offers free family planning clinics, contraception, antenatal services, and sexual health advice.</li>
+            <li><strong>National STD/AIDS Control Programme (NSACP):</strong> The central "Suwa Setha" clinic in Colombo and clinics in major hospitals island-wide offer free, confidential STI testing, counseling, and treatment.</li>
+            <li><strong>Family Planning Association (FPA Sri Lanka):</strong> A key organization providing youth-friendly services, contraception, and sexual health counselling.</li>
+        </ul>
+        
+        <h4>2. Helplines & Counseling:</h4>
+        <ul>
+            <li><strong>National Mental Health Helpline:</strong> <a href="tel:1926"><strong>1926</strong></a> (Available 24/7 island-wide for any mental health issue or stress related to sexuality).</li>
+            <li><strong>Sumithrayo:</strong> <a href="tel:0112682535"><strong>011-2682535</strong></a> (A voluntary organization offering confidential emotional support. You can call or visit them in person).</li>
+            <li><strong>Sri Lanka Tele-Counselling Service:</strong> <a href="tel:1333"><strong>1333</strong></a> (Professional counselling for various issues).</li>
+        </ul>
+    </div>
+</section>
+        
+        <section id="open_discussions">
+            <div class="lang-si">
+                <h2>මාතෘකාව: දෙමාපියන් සහ ප්‍රජාව සමඟ විවෘත සාකච්ඡා </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://rightforeducation.org/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-03-at-16.42.54.jpeg" alt="open discussions">
+					<p>
+						<b>මව්පිතෘන් හා ප්‍රජාව සමග ලිංගික හා ප්‍රජනන සෞඛ්‍යය පිළිබඳ විවෘත සංවාද අවශ්‍ය වන්නේ ඇයි ?</b>
+					යෞවන පරපුර, මව්පිතෘන් සහ පුළුල් ප්‍රජාව අතර ලිංගික හා ප්‍රජනන සෞඛ්‍යය (Sexual and Reproductive Health - SRH) පිළිබඳ විවෘත සංවාදය අත්‍යවශ්‍ය වේ. මෙවැනි සංවාද සමාජයකට සෞඛ්‍ය සම්පන්න, දැනුමෙන් පිරුණු සහ වගකීම් ගන්නා පුරවැසියන් පිළිවෙලකට ගොඩනගා ගැනීමට උපකාරී වේ. සාම්ප්‍රදායිකව, මෙවැනි කරුණු "නිහතමානී" හෝ "නැවත නොකියවිය යුතු" ලෙස සලකන නමුත් එවැනි කතා විරහිත වීම නිසා යෞවනයින් අසත්‍ය දැනුමකට හා අවදානම් හැසිරීම්වලට ලක්වෙති.
+	</p>
+					</div>
+					<p>
+					<ol>
+					<li><h3>නිවැරදි සහ විශ්වාසදායක තොරතුරු ලබාදීම </h3> </li>
+					<p>මව්පිතෘන් සහ ප්‍රජාව ලිංගික හා ප්‍රජනන සෞඛ්‍යය පිළිබඳ විවෘතව කතා කළ විට, යෞවනයින්ට ඔවුන්ගේ ශරීරය, යෞවන අවධිය, මසික චක්‍රය, ගර්භනිරෝධන ක්‍රම, සහ ආරක්ෂිත ලිංගික හැසිරීම් පිළිබඳ නිවැරදි දැනුම ලැබිය හැක.
+මේ විදියට නොවී නම්, ඔවුන් සමවියන්ගෙන්, මාධ්‍යයෙන්, හෝ අන්තර්ජාලයෙන් අසත්‍ය තොරතුරු ලබාගනිමින් අවදානම් තත්ත්වයන්ට ලක් විය හැක.  </p>
+					<li><h3>සෞඛ්‍ය අවදානම් අඩු කිරීම </h3> </li>
+					<p>දැනුම නොමැතිකම නිසා නොසලකා හැරූ ගර්භණීභාවය, ලිංගිකව පැමිණෙන රෝග (STIs), සහ අසුරක්ෂිත ගර්භපාත වැනි ගැටළු ඇතිවිය හැක.
+විවෘත සංවාද මේවා වැලැක්වීමට උපකාරී වන අතර ආරක්ෂිත හැසිරීම්, වගකීම් සහ ගරු කරන සම්බන්ධතා පිළිබඳ අවබෝධය වැඩි කරයි.
+ </p>
+					<li><h3>විශ්වාසය සහ භාවනාවික සෞඛ්‍යය වර්ධනය කිරීම </h3> </li>
+					<p>දරුවන්ට මව්පිතෘන්ගෙන් නිදහසේ ප්‍රශ්න ඇසීමට හැකි වූ විට, ඔවුන්ගේ විශ්වාසය, ස්වභාව ගරුභාවය, සහ මානසික සුරක්ෂිතභාවය වර්ධනය වේ.
+ඒ සමග, ඔවුන්ට කුතුහලයෙන් හෝ සමවියන්ගේ පීඩනයෙන් නොව, විවේචනාත්මක තීරණ ගැනීමට හැකි වේ.
+ </p>
+					<li><h3> පවුලීය සහ ප්‍රජා සම්බන්ධතා ශක්තිමත් කිරීම
+ </h3> </li>
+					<p>මෙවැනි විවෘත සංවාදය මඟින් දරුවන් සහ මව්පිතෘන් අතර විශ්වාසය ගොඩනගා ගනී.
+ඒ සමග ප්‍රජාවද එකට එකතු වී යෞවනයින්ගේ නිවැරදි වර්ධනයට සහාය දක්වයි. එවිට ඔවුන්ට ආරක්ෂිත හා දැනුමෙන් පිරුණු පරිසරයක් ලැබේ. </p>
+					<li><h3>ලිංගික සමානත්වය හා ගරුභාවය ප්‍රවර්ධනය කිරීම </h3> </li>
+					<p>විවෘත සංවාද මඟින් ගැහැණු සහ පුරුෂ ලිංගයන් අතර එකිනෙකාට ගරු කිරීම, සහ අසාධාරණ සම්ප්‍රදායන්ට සහ ලිංගික ප්‍රචණ්ඩත්වයට විරුද්ධව ක්‍රියා කිරීම උත්සාහ කරයි.
+එමඟින් ගැහැණු ළමයින් සහ මව්වරුන්ට තම ප්‍රජනන තීරණ ගැනීමට බලය ලැබේ.
+ </p>
+					<li><h3>වගකිවයුතු පුරවැසියන් බිහි කිරීම </h3> </li>
+					<p> ලිංගික හා ප්‍රජනන සෞඛ්‍යය පිළිබඳ අවබෝධයක් ඇති යෞවන පරපුරක්, අනාගතයේදී වගකීම් ගන්නා, අන් අයගේ හිමිකම් ගරු කරන, සහ සෞඛ්‍ය සම්පන්න සමාජයකට දායක වන පුරවැසියන් බවට පත්වේ.
+</p> 
+
+					
+					</ol>	
+					ඒ අනුව, මව්පිතෘන් හා ප්‍රජාව සමඟ විවෘත සංවාදය යනු යෞවනයින්ගේ සෞඛ්‍යය, ආරක්ෂාව, හා අනාගතය සඳහා අත්‍යවශ්‍ය මඟපෙන්වීමක් බව පැහැදිලිය.
+						</p>
+			
+				
+            </div>
+            <div class="lang-en">
+                <h2>Topic: Open Discussions with Parents and the Community </h2>
+                <p></p>
+				<div class="flex-container">
+                    <img src="https://rightforeducation.org/wp-content/uploads/2025/04/WhatsApp-Image-2025-04-03-at-16.42.54.jpeg" alt="open discussions">
+				<p><b>Why Open Discussion with Parents and the Community about Sexual and Reproductive Health is Needed?</b> 
+				Open discussions on sexual and reproductive health (SRH) between young people, parents, and the wider community are essential for creating a healthy, informed, and responsible society.
+				Traditionally, such topics are considered sensitive or taboo, but avoiding them often leads to misunderstanding and risky behavior.
+				</p>
+				</div>
+				<ol>
+				<li><h3>Provides Accurate and Reliable Information </h3> </li>
+				<p>When parents and community members openly talk about sexual and
+				reproductive health, young people can learn the truth about their bodies, puberty, menstruation, contraception, and safe sexual behavior. </p>
+				<p>Without this, they might depend on misinformation from peers, media, or the internet, which can be misleading or harmful. </p>
+				<li><h3>Reduces Health Risks </h3> </li>
+				<p>Lack of awareness can lead to problems such as unplanned pregnancies, sexually transmitted infections (STIs), and unsafe abortions.
+Open discussions help prevent these by teaching safe practices, encouraging responsibility, and promoting respectful relationships. </p>
+				<li><h3>Builds Confidence and Emotional Well-being </h3> </li>
+				<p>When children feel free to ask questions from parents, they develop self-confidence, self-respect, and emotional security.
+They also learn to make thoughtful decisions rather than acting out of curiosity or peer pressure. </p>
+				<li><h3>Strengthens Family and Community Bonds </h3> </li>
+				<p>Regular communication about such issues builds trust between children and parents.
+It also encourages the community to collectively support young people’s development, creating a safe environment for them to grow and learn. </p>
+				<li><h3>Promotes Gender Equality and Respect </h3> </li>
+				<p>Open dialogue encourages mutual respect between genders and challenges harmful cultural practices, discrimination, and gender-based violence.
+It also empowers girls and women to take control of their own reproductive choices. </p>
+				<li><h3> Encourages Responsible Citizenship
+ </h3> </li>
+				<p>When young people understand sexual and reproductive health, they are more likely to become responsible adults who respect others’ rights, value consent, and contribute to a healthier society. </p>
+				
+				
+
+				</ol>
+            </div>
+        </section>
+        
+        <section id="mental_wellbeing">
+    
+    <div class="lang-si">
+        <h2>ලිංගිකත්වය හා සම්බන්ධ මානසික යහපැවැත්ම</h2>
+        <div class="flex-container">
+        <img src="https://hbr.org/resources/images/article_assets/2022/10/A_Oct22_06_mental-health_1058086058-1024x576.jpg" alt="mental Well-being">
+        
+        <p>ලෝක සෞඛ්‍ය සංවිධානයට (WHO) අනුව, ලිංගික සෞඛ්‍යය යනු හුදෙක් රෝගාබාධවලින් තොර වීම පමණක් නොව, ලිංගිකත්වය සහ ලිංගික සබඳතා සම්බන්ධ සියලු කරුණු වලදී සම්පූර්ණ කායික, මානසික සහ සමාජීය යහපැවැත්ම තත්ත්වයකි. එබැවින්, මානසික යහපැවැත්ම යනු ලිංගික සෞඛ්‍යයේ අත්‍යවශ්‍ය අංගයකි.</p>
+		</div>
+        <h3>අන්තර් සම්බන්ධතාවය</h3>
+        <p>ලිංගිකත්වය සහ මානසික සෞඛ්‍යය එකිනෙකට දැඩි ලෙස බලපායි.</p>
+        <ul>
+            <li><strong>යහපත් ලිංගික ජීවිතය:</strong> ආදරණීය, ගෞරවාන්විත සහ දෙපාර්ශවයේම අන්‍යෝන්‍ය කැමැත්ත මත පදනම් වූ ලිංගික සබඳතා මගින් ආත්ම අභිමානය, විශ්වාසය සහ සබඳතාවයේ තෘප්තිය වැඩි දියුණු කරයි. මෙය සාමාන්‍ය මානසික යහපැවැත්මට ධනාත්මකව බලපායි.</li>
+            <li><strong>මානසික ගැටළු වල බලපෑම:</strong> මානසික අවපීඩනය, කාංසාව සහ ආතතිය වැනි තත්ත්වයන් ලිංගික ආශාව (Libido) අඩුවීම, ලිංගික උත්තේජනයට අපහසුතා හෝ ලිංගික දුර්වලතා ඇති කිරීමට සෘජුවම බලපායි. මෙය තවදුරටත් මානසික පීඩාව සහ සම්බන්ධතා ගැටළු ඇති කරයි.</li>
+            <li><strong>සෘණාත්මක අත්දැකීම්:</strong> ලිංගික හිංසනය, අපයෝජනය, ලිංගිකත්වය පිළිබඳ මිත්‍යා මත, සමාජයේ කොන් කිරීම් සහ ලැජ්ජාව (විශේෂයෙන් LGBTQ+ පුද්ගලයින් සඳහා) දැඩි මානසික ආතතිය, හුදකලාව සහ ඇතැම් විට සියදිවි නසාගැනීමේ සිතුවිලි වලට පවා හේතු විය හැකිය.</li>
+        </ul>
+
+        <h3>යහපැවැත්ම ප්‍රවර්ධනය කිරීම</h3>
+        <p>ලිංගිකත්වය හා සම්බන්ධ යහපත් මානසික තත්ත්වයක් පවත්වා ගැනීමට නම්:</p>
+        <ul>
+            <li><strong>නිවැරදි දැනුම:</strong> ලිංගිකත්වය සහ ප්‍රජනක සෞඛ්‍යය පිළිබඳ විද්‍යාත්මක හා වයසට ගැළපෙන අධ්‍යාපනයක් තිබීම අත්‍යවශ්‍ය වේ.</li>
+            <li><strong>විවෘත සන්නිවේදනය:</strong> ලිංගික සහකරුවන් අතර ආශාවන්, සීමාවන් සහ කැමැත්ත (Consent) පිළිබඳව විවෘතව සහ අවංකව සාකච්ඡා කිරීම.</li>
+            <li><strong>සහයෝගය ලබා ගැනීම:</strong> ලිංගික දුර්වලතා හෝ අතීත කම්පන සහගත අත්දැකීම් ඇත්නම් සුදුසුකම් ලත් වෛද්‍යවරයකුගෙන්, මනෝ වෛද්‍යවරයකුගෙන් හෝ උපදේශකවරයකුගෙන් වෘත්තීය සහය පැතීම.</li>
+        </ul>
+        
+        <p>ලිංගිකත්වයේ ධනාත්මක හා ගෞරවනීය ප්‍රවේශය සහ ආරක්ෂිත, බලකිරීමෙන් තොර අත්දැකීම් ලබා ගැනීමේ හැකියාව පුද්ගලයෙකුගේ සමස්ත මානසික යහපැවැත්මට ප්‍රබලව දායක වේ.</p>
+        <p>ලිංගිකත්වය සම්බන්ධයෙන් යහපත් මානසික තත්ත්වයක් පවත්වා ගැනීම සඳහා ධනාත්මක ආකල්ප, විවෘත සන්නිවේදනය සහ ස්වයං රැකවරණය අත්‍යවශ්‍ය වේ.</p>
+
+        <h3>දැනුම හා අවබෝධය (Knowledge and Understanding)</h3>
+        <ul>
+            <li><strong>නිවැරදි අධ්‍යාපනය:</strong> ලිංගිකත්වය, ප්‍රජනක පද්ධතිය සහ ශරීරයේ ක්‍රියාකාරිත්වය පිළිබඳ විද්‍යාත්මකව නිවැරදි තොරතුරු ලබාගන්න. මිත්‍යා මත සහ සමාජයේ ඇති සෘණාත්මක ආකල්ප දුරු කිරීම මගින් අනවශ්‍ය කාංසාව සහ ලැජ්ජාව අවම කරගත හැකිය.</li>
+            <li><strong>අයිතිවාසිකම් අවබෝධය:</strong> ලිංගික හා ප්‍රජනක අයිතිවාසිකම් (Sexual and Reproductive Rights) පිළිබඳ දැනුවත් වීම. ඕනෑම ලිංගික ක්‍රියාවකට හෝ සබඳතාවකට නොමිලේ, පූර්ණ සහ අන්‍යෝන්‍ය කැමැත්ත (Consent) ලබා දීමේ අයිතිය ඔබට ඇති බව පිළිගන්න.</li>
+        </ul>
+
+        <h3>සබඳතා සහ සන්නිවේදනය (Relationships and Communication)</h3>
+        <ul>
+            <li><strong>විවෘත සංවාදය:</strong> ඔබේ සහකරු/සහකාරිය සමඟ ඔබේ ආශාවන්, සීමාවන් සහ ලිංගික අපේක්ෂාවන් ගැන අවංකව හා ගෞරවාන්විතව කතා කරන්න. සතුටුදායක ලිංගික ජීවිතයකට හොඳ සන්නිවේදනය පදනම වේ.</li>
+            <li><strong>ආරක්ෂාව සහ ගෞරවය:</strong> බලකිරීම්, වෙනස්කම් කිරීම් හෝ ප්‍රචණ්ඩත්වයෙන් තොර ආරක්ෂිත සහ ප්‍රීතිමත් ලිංගික අත්දැකීම් සඳහා වටපිටාවක් නිර්මාණය කරගන්න.</li>
+        </ul>
+
+        <h3>ස්වයං රැකවරණය සහ කළමනාකරණය (Self-Care and Management)</h3>
+        <ul>
+            <li><strong>මානසික ආතතිය කළමනාකරණය:</strong> ලිංගික ආශාව අඩුවීමට ප්‍රධාන හේතුවක් වන ආතතිය, කාංසාව සහ මානසික අවපීඩනය කළමනාකරණය කරන්න. ව්‍යායාම, භාවනා හෝ ප්‍රමාණවත් නින්දක් ලබා ගැනීම මානසික සෞඛ්‍යයට උපකාරී වේ.</li>
+            <li><strong>ධනාත්මක ආත්ම අභිමානය:</strong> ඔබේ ශරීරය සහ ලිංගිකත්වය පිළිබඳව ධනාත්මක ආකල්පයක් ගොඩනගා ගන්න. කාර්යසාධනය නොව තෘප්තිය කෙරෙහි අවධානය යොමු කරන්න.</li>
+        </ul>
+
+        <h3>විශ්වවිද්‍යාල සිසුන්ගේ ලිංගිකත්වය හා සම්බන්ධ මානසික යහපැවැත්ම සඳහා පියවර</h3>
+        <p>විශ්වවිද්‍යාලයීය පරිසරය තුළ මානසික යහපැවැත්ම පවත්වා ගැනීමට පහත පියවර උපකාරී වේ:</p>
+        
+        <h4>1. දැනුම හා මිත්‍යා දුරලීම</h4>
+        <ul>
+            <li><strong>නිවැරදි තොරතුරු සොයන්න:</strong> ලිංගික සෞඛ්‍යය, උපත් පාලනය සහ ලිංගාශ්‍රිත රෝග (STIs) ගැන විශ්වාසදායක මූලාශ්‍රවලින් (විශ්වවිද්‍යාල සෞඛ්‍ය මධ්‍යස්ථානය, වෛද්‍යවරුන්) නිවැරදි තොරතුරු ලබාගන්න.</li>
+            <li><strong>මිත්‍යා විශ්වාස අභියෝගයට ලක් කරන්න:</strong> ලිංගිකත්වය පිළිබඳ සමාජයේ ඇති වැරදි අදහස් සහ මිත්‍යා විශ්වාස (උදා: කන්‍යාභාවය, ලිංගිකත්වයේ කාර්යසාධනය) ඔබේ මනසින් දුරු කර නිවැරදි අවබෝධය ඇති කරගන්න.</li>
+        </ul>
+        
+        <h4>2. සීමා සහ කැමැත්ත (Consent)</h4>
+        <ul>
+            <li><strong>සීමා තීරණය කරන්න:</strong> ඔබගේ සබඳතා වලදී ඔබ අපේක්ෂා කරන ලිංගික හා චිත්තවේගීය සීමා මායිම් මොනවාදැයි පැහැදිලිව තීරණය කර එයට ගරු කරන්න.</li>
+            <li><strong>කැමැත්ත පාලනය කරන්න:</strong> සෑම විටම නිදහස්, දැනුවත් සහ ස්ථිර කැමැත්ත (Free, Informed, and Enthusiastic Consent) පමණක් ලබා දෙන්න හෝ ලබා ගන්න. 'නැහැ' කීමට ඔබට අයිතියක් ඇත.</li>
+        </ul>
+
+        <h4>3. විවෘත සන්නිවේදනය</h4>
+        <ul>
+            <li><strong>සහකරු සමඟ කතා කරන්න:</strong> ලිංගික ක්‍රියාවන්ට පෙර, අතරතුර සහ පසුව ඔබේ හැඟීම්, අවශ්‍යතා සහ අපහසුතා පිළිබඳව ඔබේ සහකරු/සහකාරිය සමඟ විවෘතව කතා කරන්න.</li>
+            <li><strong>විශ්වාසවන්තයෙකු සමඟ කතා කරන්න:</strong> ලිංගිකත්වය සම්බන්ධව මානසික පීඩනයක් හෝ ගැටලුවක් ඇත්නම් විශ්වාසදායක මිතුරෙකු, දෙමාපියෙකු හෝ උපදේශකවරයෙකු (Counsellor) සමඟ කතා කරන්න.</li>
+        </ul>
+        
+        <h4>4. ස්වයං රැකවරණය සහ ආරක්ෂාව</h4>
+        <ul>
+            <li><strong>ආරක්ෂිත පිළිවෙත්:</strong> ලිංගිකව එක්වන්නේ නම්, අනවශ්‍ය ගැබ් ගැනීම් සහ STIs වළක්වා ගැනීමට කොන්ඩම් වැනි ඵලදායී උපත් පාලන ක්‍රම නිවැරදිව භාවිතා කිරීම ගැන අවධානය යොමු කරන්න. මෙය මානසික සුවයට වැදගත් වේ.</li>
+            <li><strong>වෘත්තීය උපදෙස්:</strong> ලිංගිකත්වය පිළිබඳව ඇතිවන කාංසාව, මානසික ආතතිය හෝ ලිංගික හිංසනයක අත්දැකීමක් ඇත්නම්, විශ්වවිද්‍යාලයේ උපදේශන සේවා හෝ සෞඛ්‍ය මධ්‍යස්ථානය වෙත යොමු වන්න.</li>
+        </ul>
+        
+        <h4>5. ආත්ම අභිමානය වර්ධනය කිරීම</h4>
+        <ul>
+            <li><strong>ශරීරයට ආදරය කරන්න:</strong> ඔබේ ශරීරය සහ ලිංගික අනන්‍යතාවය (Sexual Identity) සහ ලිංගික දිශානතිය (Sexual Orientation) කුමක් වුවත්, එය පිළිගෙන ගරු කරන්න.</li>
+            <li><strong>සතුට කෙරෙහි අවධානය:</strong> ලිංගිකත්වය යනු හුදෙක් කාර්යසාධනයක් නොව, විනෝදයක් සහ සම්බන්ධතාවයක් බව වටහා ගන්න.</li>
+        </ul>
+    </div>
+			 
+            <div class="lang-en">
+        <h2>Psychological Well-being in Relation to Sexuality</h2>
+        <div class="flex-container">
+        <img src="https://hbr.org/resources/images/article_assets/2022/10/A_Oct22_06_mental-health_1058086058-1024x576.jpg" alt="mental Well-being">
+        
+        <p>According to the WHO, sexual health is not merely the absence of disease or dysfunction, but a state of complete physical, mental, and social well-being in all matters relating to sexuality and sexual relationships. Therefore, mental well-being is an essential component of sexual health.</p>
+		</div>
+        <h3>Interrelationship between Sexuality and Mental Health</h3>
+        <p>Sexuality and mental health strongly influence each other.</p>
+        <ul>
+            <li><strong>Positive sexual life:</strong> Loving, respectful, and mutually consensual sexual relationships enhance self-esteem, trust, and satisfaction within the relationship, positively contributing to overall psychological well-being.</li>
+            <li><strong>Impact of psychological issues:</strong> Conditions such as depression, anxiety, and stress can directly reduce sexual desire (libido), cause difficulties in sexual arousal or sexual dysfunction, which may further worsen emotional distress and create relationship problems.</li>
+            <li><strong>Negative experiences:</strong> Sexual violence, abuse, myths and taboos about sexuality, and social stigma (especially for LGBTQ+ individuals) can lead to severe psychological distress, isolation, and even suicidal thoughts.</li>
+        </ul>
+
+        <h3>Promoting Well-being</h3>
+        <p>To maintain a healthy psychological state related to sexuality:</p>
+        <ul>
+            <li><strong>Accurate Knowledge:</strong> Having scientific and age-appropriate education on sexuality and reproductive health is essential. Correct information reduces unnecessary anxiety and shame caused by myths or misinformation.</li>
+            <li><strong>Open Communication:</strong> Discuss desires, boundaries, and consent openly and honestly with one’s sexual partner.</li>
+            <li><strong>Seeking Support:</strong> If one experiences sexual difficulties or trauma, professional support from a qualified doctor, psychologist, or counselor should be sought.</li>
+        </ul>
+        
+        <p>A positive and respectful approach to sexuality, along with safe and non-coercive experiences, significantly contributes to one’s overall psychological well-being. Maintaining a healthy mental state regarding sexuality requires positive attitudes, open communication, and self-care.</p>
+
+        <h3>Knowledge and Understanding</h3>
+        <ul>
+            <li><strong>Proper Education:</strong> Obtain accurate scientific knowledge about sexuality, the reproductive system, and bodily functions.</li>
+            <li><strong>Understanding Rights:</strong> Be aware of your sexual and reproductive rights — every person has the right to give or withhold free, informed, and mutual consent in any sexual act or relationship.</li>
+        </ul>
+
+        <h3>Relationships and Communication</h3>
+        <ul>
+            <li><strong>Open Dialogue:</strong> Speak honestly and respectfully with your partner about your feelings, expectations, and boundaries.</li>
+            <li><strong>Safety and Respect:</strong> Create an environment for safe and enjoyable sexual experiences free from coercion or violence.</li>
+        </ul>
+
+        <h3>Self-care and Management</h3>
+        <ul>
+            <li><strong>Managing Stress:</strong> Manage stress, anxiety, and depression — the main causes of decreased sexual desire. Exercise, meditation, and sufficient sleep help maintain mental health.</li>
+            <li><strong>Positive Self-esteem:</strong> Build a healthy and positive attitude toward your body and sexuality. Focus on satisfaction, not performance.</li>
+        </ul>
+
+        <h3>Steps for University Students to Promote Sexual and Mental Well-being</h3>
+        <p>To maintain mental well-being in the university environment, the following steps are helpful:</p>
+        
+        <h4>1. Accurate Knowledge and Dispelling Myths</h4>
+        <ul>
+            <li><strong>Seek information:</strong> Seek information about sexual health, contraception, and sexually transmitted infections (STIs) from reliable sources such as university health centers or medical professionals.</li>
+            <li><strong>Challenge false social beliefs:</strong> Challenge false social beliefs and myths (e.g., virginity myths or performance-related misconceptions) to develop a healthy understanding.</li>
+        </ul>
+        
+        <h4>2. Boundaries and Consent</h4>
+        <ul>
+            <li><strong>Set clear limits:</strong> Identify your emotional and sexual boundaries in relationships and respect them.</li>
+            <li><strong>Ensure consent:</strong> Always engage in sexual activity with free, informed, and enthusiastic consent. You always have the right to say “no.”</li>
+        </ul>
+
+        <h4>3. Open Communication</h4>
+        <ul>
+            <li><strong>Talk with your partner:</strong> Talk with your partner before, during, and after sexual activity about your feelings, needs, and any discomforts.</li>
+            <li><strong>Talk to someone you trust:</strong> If you experience mental stress or confusion related to sexuality, talk to a trusted friend, family member, or counselor.</li>
+        </ul>
+        
+        <h4>4. Self-protection and Safety</h4>
+        <ul>
+            <li><strong>Safe practices:</strong> If you are sexually active, use effective contraceptive methods (such as condoms) correctly to prevent unwanted pregnancies and STIs — this supports mental peace.</li>
+            <li><strong>Professional guidance:</strong> If you face anxiety, stress, or sexual violence, seek help from university counseling services or health centers.</li>
+        </ul>
+        
+        <h4>5. Building Self-esteem</h4>
+        <ul>
+            <li><strong>Body positivity:</strong> Respect and accept your body, sexual identity, and sexual orientation, whatever they may be.</li>
+            <li><strong>Focus on joy:</strong> Understand that sexuality is not merely about performance, but about connection, intimacy, and shared happiness.</li>
+        </ul>
+
+        <h3>Conclusion</h3>
+        <p>A combination of positive attitudes, open communication, and self-care is vital for maintaining both sexual health and psychological well-being. Healthy sexuality, based on respect, consent, and understanding, is a foundation for a happy and balanced life.</p>
+    </div>
+</section>
+
+	<section id="comments">
+    
+    <div class="lang-si">
+        <h2>ඔබගේ අදහස් සහ ගැටළු</h2>
+        <p>මෙම ව්‍යාපෘතිය පිළිබඳව හෝ මෙම මාතෘකා පිළිබඳව ඔබට ඇති ඕනෑම ගැටලුවක්, ප්‍රශ්නයක් හෝ අදහසක් පහත පෝරමය හරහා අප වෙත යොමු කරන්න. ඔබගේ ප්‍රතිචාර අපට ඉතා වැදගත් වේ.</p>
+        
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeh_SjFjKoZ9HJHbW3cWZG8wzXay8PB4KU48ALfiylsdj2AiQ/viewform?embedded=true" 
+                width="100%" 
+                height="1162" 
+                frameborder="0" 
+                marginheight="0" 
+                marginwidth="0">Loading…</iframe>
+        
+    </div>
+
+    <div class="lang-en">
+        <h2>Your Comments and Questions</h2>
+        <p>Please use the form below to send us any questions, problems, or ideas you have about this project or these topics. Your feedback is very important to us.</p>
+        
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeh_SjFjKoZ9HJHbW3cWZG8wzXay8PB4KU48ALfiylsdj2AiQ/viewform?embedded=true" 
+                width="100%" 
+                height="1162" 
+                frameborder="0" 
+                marginheight="0" 
+                marginwidth="0">Loading…</iframe>
+    </div>
+</section>
+        
+    </main>
+
+    <footer>
+        <p class="lang-si">&copy; 2025 - ENH 3155 ව්‍යාපෘතිය.  </p>
+        <p class="lang-en">&copy; 2025 - ENH 3155 Project. </p>
+        <p class="lang-si"> BA numbers - 2022ba25793 / 2022ba25747 / ⁠2022ba25777 / 2022ba25732 / 2022ba25746 / 2022ba25775 / ⁠2022ba25764 / ⁠2022ba25757 / ⁠2022ba25787 / 2022ba25763 </p>
+        <p class="lang-en"> BA numbers - 2022ba25793 / 2022ba25747 / ⁠2022ba25777 / 2022ba25732 / 2022ba25746 / 2022ba25775 / ⁠2022ba25764 / ⁠2022ba25757 / ⁠2022ba25787 / 2022ba25763 </p>
+       
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            const sinhalaElements = document.querySelectorAll('.lang-si');
+            const englishElements = document.querySelectorAll('.lang-en');
+            const langButtons = document.querySelectorAll('.lang-btn');
+            
+            if (lang === 'si') {
+                // සිංහල පෙන්වන්න
+                sinhalaElements.forEach(el => {
+                    if(el.tagName === 'LI') { el.style.display = 'list-item'; } 
+                    else { el.style.display = 'block'; }
+                });
+                // English හංගන්න
+                englishElements.forEach(el => el.style.display = 'none');
+            } else {
+                // සිංහල හංගන්න
+                sinhalaElements.forEach(el => el.style.display = 'none');
+                // English පෙන්වන්න
+                englishElements.forEach(el => {
+                    if(el.tagName === 'LI') { el.style.display = 'list-item'; } 
+                    else { el.style.display = 'block'; }
+                });
+            }
+            
+            // Active button එක මාරු කිරීම
+            langButtons.forEach(btn => {
+                btn.classList.remove('active');
+                if (btn.getAttribute('data-lang') === lang) {
+                    btn.classList.add('active');
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>
